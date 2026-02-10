@@ -1,0 +1,77 @@
+---
+title: "Projects"
+format: html
+---
+
+## **Postgraduate Projects**
+
+- **Climate Change Impact on Agriculture (August 2024 – Nov 2024)** 
+
+    • Conducted exploratory and predictive data analysis on global crop yield trends to evaluate the impact of climate change.
+    • Analysed multi-country datasets (Russia, India, USA, and Australia) to identify regional yield variations and sustainability challenges. 
+    • Delivered actionable insights to support climate-resilient agricultural policy planning.
+
+- **Index Condition Pushdown Optimization (August 2024 – Nov 2024)** 
+
+    • Implemented Index Condition Pushdown (ICP) to enhance database query performance and reduce unnecessary data retrievals. 
+    • Optimized query execution speed by up to 40% by filtering data at the storage engine level. 
+    • Improved system efficiency and scalability for large-scale analytical workloads.
+
+- **Explanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)**
+
+    • Performed statistical and regression analysis to investigate gender-based gaps in access to digital financial services. 
+    • Identified key demographic and socio-economic barriers limiting women’s participation in digital finance. 
+    • Proposed data-driven recommendations for gender-inclusive financial policies and development programs.
+
+- **Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)** 
+
+    • Designed a digital ecosystem framework leveraging technology to reduce food waste in Singapore. 
+    • Conducted data analytics and stakeholder analysis to identify systemic inefficiencies and sustainability bottlenecks. 
+    • Proposed technology-driven policy interventions for urban food waste management and resource optimization.
+
+- **Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)** 
+
+    • Processed multimodal data (text and audio) using tokenization and MFCC feature extraction to detect emotional sentiment. 
+    • Trained and optimized CNN, LSTM, and Transformer models, improving classification accuracy by over 15%. 
+    • Delivered a high-performance deep learning pipeline for emotion recognition and sentiment understanding.
+
+- **Enhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)** 
+
+    • Developed data models to identify revenue-growth opportunities while maintaining service quality. 
+    • Applied predictive analytics to uncover factors influencing customer satisfaction and retention. 
+    • Proposed a strategic revenue management framework that improved profitability and long-term competitiveness.
+
+- **Stock Portfolio Analysis & Risk Management (April 2025 – June 2025)**
+
+    • Built an Excel-based financial simulation tool using What-If Analysis and Solver to optimize investment portfolios. 
+    • Analyzed risk–return trade-offs to support informed decision-making. 
+    • Improved understanding of portfolio diversification and financial performance forecasting.
+
+- **Optimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)**
+
+    •Developed an end-to-end machine learning pipeline to forecast weekly item-level demand per store, addressing retail stockout and overstock challenges.
+    •Engineered time-series and seasonal features (rolling sales windows, trends, holidays) and trained XGBoost and Random Forest models using time-based validation.
+    •Automated data ingestion, feature processing, training, and batch inference using Airflow and Docker, following a production-ready Medallion architecture.
+    •Designed inventory replenishment logic combining predicted demand, lead time, safety stock, and business constraints (storage capacity, shelf life).
+    •Implemented model and business monitoring (RMSE, MAPE, stock-out and overstock rates, drift detection) to support continuous improvement and data-driven decisions.
+
+
+## **Undergraduate Projects**
+
+- **COVID-19 Dashboard (August 2020 – May 2021)**
+
+    • Designed and deployed an interactive dashboard to visualize COVID-19 trends using geospatial and temporal data for research analysis. 
+    • Utilized Python (Pandas, NumPy, Matplotlib) and Folium in Jupyter Notebook to generate dynamic maps and analytical insights. 
+    • Improved data accessibility for researchers by providing real-time, map-based pandemic tracking.
+
+- **OurApp – Node.js-based Content Sharing Website (August 2021 – May 2022)** 
+
+    • Developed a full-stack web application enabling users to post and share creative content such as poems and short writings. 
+    • Built using HTML, CSS, JavaScript, and Node.js for seamless front-end and back-end integration. 
+    • Published a related paper in the International Journal of Innovation Science and Research Technology, showcasing project innovation.
+
+- **Blood Bank Management System : Personal project** 
+
+    • Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks. 
+    • Tools & Technologies: Java, NetBeans IDE. 
+    • Enhanced operational efficiency by digitizing manual record-keeping processes.

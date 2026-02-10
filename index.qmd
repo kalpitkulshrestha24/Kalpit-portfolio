@@ -1,0 +1,11 @@
+---
+title: "Welcome to My Data World 🌐"
+---
+
+Hello! I’m Kalpit Kulshrestha, a curious explorer in the universe of data and code. Numbers don’t just tell a story—they whisper secrets, and I love listening. From building predictive models to dissecting complex datasets, I thrive on turning raw information into actionable insights.
+
+But data alone isn’t enough. Behind every line of code, there’s creativity, problem-solving, and a little bit of magic. I enjoy crafting clean, efficient, and smart solutions that bridge the gap between business challenges and technological possibilities.
+
+Whether it’s analyzing trends, visualizing patterns, or coding the next data solution, I’m driven by one goal: making sense of the chaos and finding clarity in complexity.
+
+Dive in, explore my projects, and let’s uncover what data can really do together.

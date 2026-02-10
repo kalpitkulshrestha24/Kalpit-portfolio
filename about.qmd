@@ -1,0 +1,40 @@
+---
+title: "About Me"
+format: html
+---
+
+I am a **Master of IT in Business (Data Analytics) student at Singapore Management University (SMU)** with a strong background in **cloud computing, data analysis, and machine learning**.  
+
+I am passionate about **turning complex data into insights** that drive **business and operational decisions**.
+
+---
+
+## 🎓 Education
+- **Singapore Management University (SMU)** – MITB in Data Analytics (2024 – 2026)
+- **Bachelor of Technology in Computer Science and Engineering - Cloud Computing & Virtualization** (2018 - 2022)
+
+---
+
+## 🛠 Skills
+- **Programming & Analytics:** Python (Pandas, NumPy, scikit-learn), R, SQL  
+- **Data Visualization:** Matplotlib, Seaborn, Plotly, NumPy  
+- **Machine Learning:** Regression, Classification, Clustering, ML Pipelines  
+- **Tools & Cloud:** GitHub, Quarto, Jupyter, Google Cloud, Tableau, VS code, NetbeansIDE, 
+
+---
+
+## 📈 Internship
+- **SMU - Lee Kong Chian School of Business (June 2025 - November 2025)**
+
+    *Research Assistant Intern, Operation Management (Maritime)*
+
+        • Maritime research focuses on liner shipping complex and port competitiveness
+        • Performed data analysis, NetworkX python and ML modelling on large maritime port and vessel datasets to assess performance and competitiveness.
+        • Collaborated with faculty and research teams to produce research papers and reports for the maritime sector.
+
+---
+
+## 📫 Contact Me
+- [LinkedIn](https://www.linkedin.com/in/kalpit-kulshrestha-24092000sjbsvm/)  
+- [Email](kalpitkulshrestha15@gmail.com)  
+- [Resume](files/Kalpit_Resume.pdf)

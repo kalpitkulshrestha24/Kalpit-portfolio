@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome to My Data World 🌐",
+    "section": "",
+    "text": "Hello! I’m Kalpit Kulshrestha, a curious explorer in the universe of data and code. Numbers don’t just tell a story—they whisper secrets, and I love listening. From building predictive models to dissecting complex datasets, I thrive on turning raw information into actionable insights.\nBut data alone isn’t enough. Behind every line of code, there’s creativity, problem-solving, and a little bit of magic. I enjoy crafting clean, efficient, and smart solutions that bridge the gap between business challenges and technological possibilities.\nWhether it’s analyzing trends, visualizing patterns, or coding the next data solution, I’m driven by one goal: making sense of the chaos and finding clarity in complexity.\nDive in, explore my projects, and let’s uncover what data can really do together."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a Master of IT in Business (Data Analytics) student at Singapore Management University (SMU) with a strong background in cloud computing, data analysis, and machine learning.\nI am passionate about turning complex data into insights that drive business and operational decisions."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "🎓 Education",
+    "text": "🎓 Education\n\nSingapore Management University (SMU) – MITB in Data Analytics (2024 – 2026)\nBachelor of Technology in Computer Science and Engineering - Cloud Computing & Virtualization (2018 - 2022)"
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About Me",
+    "section": "🛠 Skills",
+    "text": "🛠 Skills\n\nProgramming & Analytics: Python (Pandas, NumPy, scikit-learn), R, SQL\n\nData Visualization: Matplotlib, Seaborn, Plotly, NumPy\n\nMachine Learning: Regression, Classification, Clustering, ML Pipelines\n\nTools & Cloud: GitHub, Quarto, Jupyter, Google Cloud, Tableau, VS code, NetbeansIDE,"
+  },
+  {
+    "objectID": "about.html#projects-highlights",
+    "href": "about.html#projects-highlights",
+    "title": "About Me",
+    "section": "📈 Projects / Highlights",
+    "text": "📈 Projects / Highlights\n\nClimate Change Impact on Agrculture(August 2024 - November 2025)\n\nConducted exploratory and predictive data analysis\n\nCustomer Segmentation & Campaign Modeling: RFM analysis + predictive targeting for retail"
+  },
+  {
+    "objectID": "about.html#contact-me",
+    "href": "about.html#contact-me",
+    "title": "About Me",
+    "section": "📫 Contact Me",
+    "text": "📫 Contact Me\n\nLinkedIn\n\nEmail\n\nResume"
+  },
+  {
+    "objectID": "about.html#internship",
+    "href": "about.html#internship",
+    "title": "About Me",
+    "section": "📈 Internship",
+    "text": "📈 Internship\n\nSMU - Lee Kong Chian School of Business (June 2025 - November 2025)\nResearch Assistant Intern, Operation Management (Maritime)\n  • Maritime research focuses on liner shipping complex and port competitiveness\n  • Performed data analysis, NetworkX python and ML modelling on large maritime port and vessel datasets to assess performance and competitiveness.\n  • Collaborated with faculty and research teams to produce research papers and reports for the maritime sector."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Climate Change Impact on Agriculture (August 2024 – Nov 2024)\n• Conducted exploratory and predictive data analysis on global crop yield trends to evaluate the impact of climate change. • Analysed multi-country datasets (Russia, India, USA, and Australia) to identify regional yield variations and sustainability challenges. • Delivered actionable insights to support climate-resilient agricultural policy planning.\nIndex Condition Pushdown Optimization (August 2024 – Nov 2024)\n• Implemented Index Condition Pushdown (ICP) to enhance database query performance and reduce unnecessary data retrievals. • Optimized query execution speed by up to 40% by filtering data at the storage engine level. • Improved system efficiency and scalability for large-scale analytical workloads.\nExplanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)\n• Performed statistical and regression analysis to investigate gender-based gaps in access to digital financial services. • Identified key demographic and socio-economic barriers limiting women’s participation in digital finance. • Proposed data-driven recommendations for gender-inclusive financial policies and development programs.\nDigital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)\n• Designed a digital ecosystem framework leveraging technology to reduce food waste in Singapore. • Conducted data analytics and stakeholder analysis to identify systemic inefficiencies and sustainability bottlenecks. • Proposed technology-driven policy interventions for urban food waste management and resource optimization.\nMultimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)\n• Processed multimodal data (text and audio) using tokenization and MFCC feature extraction to detect emotional sentiment. • Trained and optimized CNN, LSTM, and Transformer models, improving classification accuracy by over 15%. • Delivered a high-performance deep learning pipeline for emotion recognition and sentiment understanding.\nEnhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)\n• Developed data models to identify revenue-growth opportunities while maintaining service quality. • Applied predictive analytics to uncover factors influencing customer satisfaction and retention. • Proposed a strategic revenue management framework that improved profitability and long-term competitiveness.\nStock Portfolio Analysis & Risk Management (April 2025 – June 2025)\n• Built an Excel-based financial simulation tool using What-If Analysis and Solver to optimize investment portfolios. • Analyzed risk–return trade-offs to support informed decision-making. • Improved understanding of portfolio diversification and financial performance forecasting.\nOptimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)\n•Developed an end-to-end machine learning pipeline to forecast weekly item-level demand per store, addressing retail stockout and overstock challenges. •Engineered time-series and seasonal features (rolling sales windows, trends, holidays) and trained XGBoost and Random Forest models using time-based validation. •Automated data ingestion, feature processing, training, and batch inference using Airflow and Docker, following a production-ready Medallion architecture. •Designed inventory replenishment logic combining predicted demand, lead time, safety stock, and business constraints (storage capacity, shelf life). •Implemented model and business monitoring (RMSE, MAPE, stock-out and overstock rates, drift detection) to support continuous improvement and data-driven decisions."
+  },
+  {
+    "objectID": "projects.html#postgraduate-projects",
+    "href": "projects.html#postgraduate-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Climate Change Impact on Agriculture (August 2024 – Nov 2024)\n• Conducted exploratory and predictive data analysis on global crop yield trends to evaluate the impact of climate change. • Analysed multi-country datasets (Russia, India, USA, and Australia) to identify regional yield variations and sustainability challenges. • Delivered actionable insights to support climate-resilient agricultural policy planning.\nIndex Condition Pushdown Optimization (August 2024 – Nov 2024)\n• Implemented Index Condition Pushdown (ICP) to enhance database query performance and reduce unnecessary data retrievals. • Optimized query execution speed by up to 40% by filtering data at the storage engine level. • Improved system efficiency and scalability for large-scale analytical workloads.\nExplanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)\n• Performed statistical and regression analysis to investigate gender-based gaps in access to digital financial services. • Identified key demographic and socio-economic barriers limiting women’s participation in digital finance. • Proposed data-driven recommendations for gender-inclusive financial policies and development programs.\nDigital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)\n• Designed a digital ecosystem framework leveraging technology to reduce food waste in Singapore. • Conducted data analytics and stakeholder analysis to identify systemic inefficiencies and sustainability bottlenecks. • Proposed technology-driven policy interventions for urban food waste management and resource optimization.\nMultimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)\n• Processed multimodal data (text and audio) using tokenization and MFCC feature extraction to detect emotional sentiment. • Trained and optimized CNN, LSTM, and Transformer models, improving classification accuracy by over 15%. • Delivered a high-performance deep learning pipeline for emotion recognition and sentiment understanding.\nEnhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)\n• Developed data models to identify revenue-growth opportunities while maintaining service quality. • Applied predictive analytics to uncover factors influencing customer satisfaction and retention. • Proposed a strategic revenue management framework that improved profitability and long-term competitiveness.\nStock Portfolio Analysis & Risk Management (April 2025 – June 2025)\n• Built an Excel-based financial simulation tool using What-If Analysis and Solver to optimize investment portfolios. • Analyzed risk–return trade-offs to support informed decision-making. • Improved understanding of portfolio diversification and financial performance forecasting.\nOptimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)\n•Developed an end-to-end machine learning pipeline to forecast weekly item-level demand per store, addressing retail stockout and overstock challenges. •Engineered time-series and seasonal features (rolling sales windows, trends, holidays) and trained XGBoost and Random Forest models using time-based validation. •Automated data ingestion, feature processing, training, and batch inference using Airflow and Docker, following a production-ready Medallion architecture. •Designed inventory replenishment logic combining predicted demand, lead time, safety stock, and business constraints (storage capacity, shelf life). •Implemented model and business monitoring (RMSE, MAPE, stock-out and overstock rates, drift detection) to support continuous improvement and data-driven decisions."
+  },
+  {
+    "objectID": "projects.html#undergraduate-projects",
+    "href": "projects.html#undergraduate-projects",
+    "title": "Projects",
+    "section": "Undergraduate Projects",
+    "text": "Undergraduate Projects\n\nCOVID-19 Dashboard (August 2020 – May 2021)\n• Designed and deployed an interactive dashboard to visualize COVID-19 trends using geospatial and temporal data for research analysis. • Utilized Python (Pandas, NumPy, Matplotlib) and Folium in Jupyter Notebook to generate dynamic maps and analytical insights. • Improved data accessibility for researchers by providing real-time, map-based pandemic tracking.\nOurApp – Node.js-based Content Sharing Website (August 2021 – May 2022)\n• Developed a full-stack web application enabling users to post and share creative content such as poems and short writings. • Built using HTML, CSS, JavaScript, and Node.js for seamless front-end and back-end integration. • Published a related paper in the International Journal of Innovation Science and Research Technology, showcasing project innovation.\nBlood Bank Management System : Personal project\n• Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks. • Tools & Technologies: Java, NetBeans IDE. • Enhanced operational efficiency by digitizing manual record-keeping processes."
+  }
+]
