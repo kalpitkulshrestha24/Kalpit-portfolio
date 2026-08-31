@@ -1,11 +1,11 @@
 ---
-title: "Welcome to My Data World 🌐"
+title: "Vision >> Passion >> Action"
+format: html
+page-layout: full
 ---
 
-Hello! I’m Kalpit Kulshrestha, a curious explorer in the universe of data and code. Numbers don’t just tell a story—they whisper secrets, and I love listening. From building predictive models to dissecting complex datasets, I thrive on turning raw information into actionable insights.
+<img src="convo2026.png" class="profile-float" width="350">
 
-But data alone isn’t enough. Behind every line of code, there’s creativity, problem-solving, and a little bit of magic. I enjoy crafting clean, efficient, and smart solutions that bridge the gap between business challenges and technological possibilities.
+I'm a data professional specializing in Python, SQL, and machine learning, currently completing my Master's in IT in Business (Data Science & Analytics) at Singapore Management University. My work spans building BI dashboards and AI-driven automation in fintech mobility, maritime research modeling, and production-ready ML pipelines for retail forecasting — turning large, messy datasets into decisions people can actually act on.
 
-Whether it’s analyzing trends, visualizing patterns, or coding the next data solution, I’m driven by one goal: making sense of the chaos and finding clarity in complexity.
-
-Dive in, explore my projects, and let’s uncover what data can really do together.
+<img src="C5_143_DSC_0297.jpeg" class="grad_img" width="450">

@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  title: "kalpit Kulshrestha" 
+  title: "Kalpit Kulshrestha" 
   navbar:
     right:
       - href: index.qmd
@@ -10,7 +10,7 @@ website:
       - about.qmd
       - href: projects.qmd
         text: Projects
-      - href: career.qmd
+      - href: Career.qmd
         text: Career
       - href: https://www.linkedin.com/in/kalpit-kulshrestha-24092000sjbsvm/
         text: LinkedIn
@@ -18,10 +18,10 @@ website:
 format:
   html:
     theme:
-      - cyberpunk
       - brand
     css: styles.css
-    toc: true
+    toc: false
+    page-layout: full
 
 
 

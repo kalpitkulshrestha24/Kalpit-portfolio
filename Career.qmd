@@ -1,0 +1,29 @@
+---
+title: "Career Journey"
+format: html
+---
+
+## **Tribore Technologies PVT LTD**                   
+- **Data Consultant (April 2026 - Present)** 
+
+    - Supported data operations and business intelligence for a driver-centric fintech mobility platform, ensuring reliable financial and operational reporting.
+    - Performed manual data reconciliation between platform transaction data and Metabase dashboards, maintaining accuracy and consistency across financial records.
+    - Built and maintained BI & MI dashboards on Metabase, enabling business and operations teams to track key metrics and drive data-informed decisions.
+    - Developed AI models using Ollama and Hugging Face (Qwen2.5-2B) to automate validation and extraction of information from invoices and documents.
+    - Streamlined document processing workflows by integrating AI-based extraction into existing operations, reducing manual review effort.
+
+## **Internship**
+- **SMU - Lee Kong Chian School of Business (June 2025 - November 2025)**
+
+    *Research Assistant Intern, Operation Management (Maritime)*
+
+    I worked as a Research Assistant Intern in the Maritime Research Group at Singapore Management University (SMU) under the supervision of Prof. Marcus Ang. During this time, I contributed to research on global liner shipping networks and maritime firm performance.
+    My work covered two projects:
+    (1) Port Competitiveness in Global Liner Shipping, which applied complex network modeling and machine learning to analyze port performance and improve maritime supply chain efficiency and sustainability.
+    (2) Liability of Foreignness, which examines foreign maritime firms operating in the United States, where I supported the project by cleaning and preparing datasets during its preliminary stage with Copenhagen Business School, Denmark
+        This experience strengthened my data analysis and research skills within the maritime and logistics domain. research papers and reports for the maritime sector.
+
+## **REW Constructions PVT LTD**
+- **Analyst (March 2022 - December 2023)**
+
+    Conducted SEO and market analysis to identify growth opportunities, boosting client acquisition and online visibility. Developed and optimized SEO campaigns achieving 40%+ engagement growth, while leveraging performance analytics to improve campaign effectiveness and reach.
