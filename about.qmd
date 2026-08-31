@@ -3,38 +3,35 @@ title: "About Me"
 format: html
 ---
 
-I am a **Master of IT in Business (Data Analytics) student at Singapore Management University (SMU)** with a strong background in **cloud computing, data analysis, and machine learning**.  
+**Hello friends,**
+
+As a **Data Consultant** at **Tribore Technology**, I specialise in architecting end-to-end data ecosystems from the ground up. From designing scalable data warehousing platforms to delivering Business Intelligence and Management Information capabilities, I help organisations move from raw data to real decisions — using tools like BigQuery, Looker, and the broader modern analytics stack.
+
+I post-graduated from **Master of IT in Business (Data Analytics)** student at **Singapore Management University (SMU)** with a strong background in **cloud computing, data analysis, and machine learning**.  
 
 I am passionate about **turning complex data into insights** that drive **business and operational decisions**.
 
 ---
 
 ## 🎓 Education
-- **Singapore Management University (SMU)** – MITB in Data Analytics (2024 – 2026)
-- **Bachelor of Technology in Computer Science and Engineering - Cloud Computing & Virtualization** (2018 - 2022)
+- **Singapore Management University (SMU)** – MITB in Data Science & Analytics (August 2024 – January 2026)
+
+- **Bachelor of Technology in Computer Science and Engineering** - Cloud Computing & Virtualization (August 2018 - May 2022)
 
 ---
 
 ## 🛠 Skills
+
 - **Programming & Analytics:** Python (Pandas, NumPy, scikit-learn), R, SQL  
 - **Data Visualization:** Matplotlib, Seaborn, Plotly, NumPy  
-- **Machine Learning:** Regression, Classification, Clustering, ML Pipelines  
-- **Tools & Cloud:** GitHub, Quarto, Jupyter, Google Cloud, Tableau, VS code, NetbeansIDE, 
+- **Machine Learning:** data extraction & data wrangling, scikit-learn, CNN, Supervised & unsupervised learning, deep learning, Neural Network
+- **Tools & Cloud:** MS Office, NetBeans, VS code, Figma UI\UX, NetworkX Library, SAS Viya, Slack, Jira, Confluence, Google Data Studio (Looker studio), Docker, Git commands, GitHub, quarto document
 
 ---
 
-## 📈 Internship
-- **SMU - Lee Kong Chian School of Business (June 2025 - November 2025)**
-
-    *Research Assistant Intern, Operation Management (Maritime)*
-
-        • Maritime research focuses on liner shipping complex and port competitiveness
-        • Performed data analysis, NetworkX python and ML modelling on large maritime port and vessel datasets to assess performance and competitiveness.
-        • Collaborated with faculty and research teams to produce research papers and reports for the maritime sector.
-
----
 
 ## 📫 Contact Me
-- [LinkedIn](https://www.linkedin.com/in/kalpit-kulshrestha-24092000sjbsvm/)  
-- [Email](kalpitkulshrestha15@gmail.com)  
-- [Resume](files/Kalpit_Resume.pdf)
+
+- [Resume](files/Kalpit_CV_2026.pdf){target="_blank"}
+- Email: kalpitkulshrestha15@gmail.com
+- Email: kalpit.k.2024@mitb.smu.edu.sg
