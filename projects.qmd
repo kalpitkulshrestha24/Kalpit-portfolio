@@ -2,8 +2,7 @@
 title: "Projects"
 format: html
 ---
-
-## **Postgraduate Projects**
+# **Postgraduate Projects**
 
 - **Climate Change Impact on Agriculture (August 2024 – Nov 2024)** 
 
@@ -34,6 +33,9 @@ format: html
     • Processed multimodal data (text and audio) using tokenization and MFCC feature extraction to detect emotional sentiment. \
     • Trained and optimized CNN, LSTM, and Transformer models, improving classification accuracy by over 15%. \
     • Delivered a high-performance deep learning pipeline for emotion recognition and sentiment understanding. \
+    • Contributed to data loading and transformation pipelines for both text and audio data, applying MFCC feature extraction to prepare inputs for machine learning models. \
+    • Built and evaluated classification models (Random Forest, Naive Bayes, CNN), focusing on measuring and improving accuracy and precision. \
+    • Presented project findings and results on the final day of the program.
 
 - **Enhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)** 
 
@@ -75,3 +77,4 @@ format: html
     • Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks. \
     • Tools & Technologies: Java, NetBeans IDE. \
     • Enhanced operational efficiency by digitizing manual record-keeping processes.\
+

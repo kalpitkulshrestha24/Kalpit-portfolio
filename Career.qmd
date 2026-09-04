@@ -9,7 +9,7 @@ format: html
     - Supported data operations and business intelligence for a driver-centric fintech mobility platform, ensuring reliable financial and operational reporting.
     - Performed manual data reconciliation between platform transaction data and Metabase dashboards, maintaining accuracy and consistency across financial records.
     - Built and maintained BI & MI dashboards on Metabase, enabling business and operations teams to track key metrics and drive data-informed decisions.
-    - Developed AI models using Ollama and Hugging Face (Qwen2.5-2B) to automate validation and extraction of information from invoices and documents.
+    - Developed AI models using Ollama and Hugging Face (Qwen3 VL-2B-Instructor) to automate validation and extraction of information from KYC documents, another AI model for AI odometer reading.
     - Streamlined document processing workflows by integrating AI-based extraction into existing operations, reducing manual review effort.
 
 ## **Internship**

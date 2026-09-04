@@ -22,10 +22,16 @@ I am passionate about **turning complex data into insights** that drive **busine
 
 ## 🛠 Skills
 
-- **Programming & Analytics:** Python (Pandas, NumPy, scikit-learn), R, SQL  
-- **Data Visualization:** Matplotlib, Seaborn, Plotly, NumPy  
-- **Machine Learning:** data extraction & data wrangling, scikit-learn, CNN, Supervised & unsupervised learning, deep learning, Neural Network
-- **Tools & Cloud:** MS Office, NetBeans, VS code, Figma UI\UX, NetworkX Library, SAS Viya, Slack, Jira, Confluence, Google Data Studio (Looker studio), Docker, Git commands, GitHub, quarto document
+- **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn), R, HTML \
+- **Cloud & Data Platforms:** Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2)
+- **Databases:** MySQL
+- **Data Science & Machine Learning:** Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling
+- **Generative AI & LLMs:** Open-Source Models (Ollama, Hugging Face, Qwen2.5-VL/Qwen3-VL, InternVL), Google API Integration
+- **Data Visualization & Analytics:** SAS Viya, Looker Studio (Google Data Studio), Metabase
+- **Developer Tools & DevOps:** Git, GitHub, Docker, VS Code, NetBeans
+- **Collaboration & Design:** Jira, Confluence, Slack, Figma (UI/UX)
+- **Certifications:** AWS: cloud foundation, understanding prompt engineering, Introduction to Snowflake SQL,
+- **Volunteer work:** Senior volunteer in NASA SPACE APP CHALLENGE, Member of Management club and online promotion team at Galgotias, Senior Under Officer in National Cadet Corps (India) at school.
 
 ---
 

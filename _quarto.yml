@@ -3,6 +3,7 @@ project:
 
 website:
   title: "Kalpit Kulshrestha" 
+  favicon: files\k_logo.png
   navbar:
     right:
       - href: index.qmd

@@ -12,3 +12,25 @@
     margin: 10 20px 20px 0;
     border-radius: 8px
 }
+
+.navbar-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000000;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.title {
+  font-size: 2 rem;
+  font-weight: 800;
+  color: #000101;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.navbar {
+  margin: 1rem 1.5rem 0 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 0.5rem 1rem;
+}
