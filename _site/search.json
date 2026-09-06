@@ -75,5 +75,33 @@
     "title": "Vision >> Passion >> Action",
     "section": "",
     "text": "Data is only as powerful as the infrastructure behind it — and that’s exactly what I build.\nData Consultant building BI dashboards and AI-driven automation — turning messy datasets into decisions people can act on."
+  },
+  {
+    "objectID": "Myself.html",
+    "href": "Myself.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Hello friends,\nAs a Data Consultant at Tribore Technology, I specialise in architecting end-to-end data ecosystems from the ground up. From designing scalable data warehousing platforms to delivering Business Intelligence and Management Information capabilities, I help organisations move from raw data to real decisions — using tools like BigQuery, Looker, and the broader modern analytics stack.\nI post-graduated from Master of IT in Business (Data Science & Analytics) student at Singapore Management University (SMU) with a strong background in cloud computing, data analysis, and machine learning.\nI am passionate about turning complex data into insights that drive business and operational decisions."
+  },
+  {
+    "objectID": "Myself.html#education",
+    "href": "Myself.html#education",
+    "title": "About Me",
+    "section": "🎓 Education",
+    "text": "🎓 Education\n\nSingapore Management University (SMU) (August 2024 – January 2026)\nMaster of IT in Business (MITB), Major in Data Science & Analytics\nMachine Learning Engineering, Applied Machine Learning, Data Science for business, Geospatial Analysis & Application, Customer Analysis & application.\nBachelor of Technology in Computer Science and Engineering (August 2018 - May 2022)\nMajor in Cloud Computing & Virtualization"
+  },
+  {
+    "objectID": "Myself.html#skills",
+    "href": "Myself.html#skills",
+    "title": "About Me",
+    "section": "🛠 Skills",
+    "text": "🛠 Skills\n\nLanguages & Frameworks: Python (Pandas, NumPy, Matplotlib, Seaborn), R, HTML\n\nCloud & Data Platforms: Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2)\nDatabases: MySQL\nData Science & Machine Learning: Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling\nGenerative AI & LLMs: Open-Source Models (Ollama, Hugging Face, Qwen2.5-VL/Qwen3-VL, InternVL), Google API Integration\nData Visualization & Analytics: SAS Viya, Looker Studio (Google Data Studio), Metabase\nDeveloper Tools & DevOps: Git, GitHub, Docker, VS Code, NetBeans\nCollaboration & Design: Jira, Confluence, Slack, Figma (UI/UX)\nCertifications: AWS: cloud foundation, understanding prompt engineering, Introduction to Snowflake SQL,\nVolunteer work: Senior volunteer in NASA SPACE APP CHALLENGE, Member of Management club and online promotion team at Galgotias, Senior Under Officer in National Cadet Corps (India) at school."
+  },
+  {
+    "objectID": "Myself.html#contact-me",
+    "href": "Myself.html#contact-me",
+    "title": "About Me",
+    "section": "📫 Contact Me",
+    "text": "📫 Contact Me\n\nResume\nEmail: kalpitkulshrestha15@gmail.com\nEmail: kalpit.k.2024@mitb.smu.edu.sg"
   }
 ]

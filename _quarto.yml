@@ -8,7 +8,7 @@ website:
     right:
       - href: index.qmd
         text: Home
-      - href: about.qmd
+      - href: Myself.qmd
         text: Myself
       - href: projects.qmd
         text: Projects
@@ -16,6 +16,10 @@ website:
         text: Career
       - href: https://www.linkedin.com/in/kalpit-kulshrestha-24092000sjbsvm/
         text: LinkedIn
+        icon: linkedin
+      - href: https://github.com/kalpitkulshrestha24
+        icon: github
+
 
 format:
   html:

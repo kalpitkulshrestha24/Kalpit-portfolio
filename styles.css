@@ -8,9 +8,11 @@
 }
 
 .grad_img {
-    float: left;
-    margin: 10 20px 20px 0;
-    border-radius: 8px
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 10px auto 20px auto;
+    border-radius: 8px;
 }
 
 .navbar-title {
@@ -33,4 +35,13 @@
   border-radius: 16px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   padding: 0.5rem 1rem;
+}
+
+.navbar-nav .nav-item {
+  margin-left: 8px;
+}
+
+/* Extra spacing specifically for icon-only items */
+.navbar-nav .nav-item .nav-link i.bi {
+  margin-right: 6px;
 }

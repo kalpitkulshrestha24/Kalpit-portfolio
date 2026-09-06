@@ -1,7 +1,6 @@
 ---
 title: "Vision >> Passion >> Action"
 format: html
-page-layout: full
 ---
 
 <img src="files/convo2026.png" class="profile-float" width="350">
