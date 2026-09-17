@@ -45,3 +45,10 @@
 .navbar-nav .nav-item .nav-link i.bi {
   margin-right: 6px;
 }
+
+.figma-float {
+  float: left;        /* or right */
+  margin:  0 20px 20px 0;
+  margin-left: 10px;
+  border-radius: 20px;
+}

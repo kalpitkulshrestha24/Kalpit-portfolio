@@ -47,6 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-d0cfe7a3482e0d49a74229a8f3b76718.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -183,13 +186,15 @@ ul.task-list li input[type="checkbox"] {
 <li>Proposed data-driven recommendations for gender-inclusive financial policies and development programs.</li>
 <li>Tools &amp; Technologies: Python, SAS Viya</li>
 </ul></li>
-<li><p><strong>Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)</strong></p>
+<li><p><strong>Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)</strong></p></li>
+</ul>
+<p><a href="files\Figma Design.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="files\Figma Design.png" class="figma-float img-fluid" width="500"></a></p>
 <ul>
-<li>Course: Digital Technologies and Sustainability</li>
-<li>Designed a digital ecosystem framework leveraging technology to reduce food waste in Singapore.</li>
-<li>Conducted data analytics and stakeholder analysis to identify systemic inefficiencies and sustainability bottlenecks.</li>
-<li>Proposed technology-driven policy interventions for urban food waste management and resource optimization.</li>
-</ul></li>
+<li><p>Course: Digital Technologies and Sustainability</p></li>
+<li><p>Designed a data-driven digital ecosystem and smart food management framework (PantryPal) to address urban food waste and resource optimization bottlenecks in Singapore.</p></li>
+<li><p>Engineered real-time data analytics and carbon accounting models to track household consumption patterns, quantify CO₂ emission impacts, and identify systemic inefficiencies.</p></li>
+<li><p>Optimized technology usage to drive long-term sustainability, combining automated recipe recommendations, expiry reminders, and financial loss metrics to minimize food spoilage.</p></li>
+<li><p>Conducted multi-stakeholder analyses to propose technology-driven policy interventions and future IoT/barcode automation capabilities aimed at scaling household-level food waste reduction.</p></li>
 <li><p><strong>Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)</strong></p>
 <ul>
 <li>Course: CS610 - Applied Machine Learning (AML)</li>
@@ -651,6 +656,38 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

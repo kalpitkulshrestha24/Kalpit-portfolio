@@ -31,10 +31,15 @@ format: html
 
 - **Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)** 
 
+![](files\Figma Design.png){.lightbox .figma-float width="500"}
+
   - Course: Digital Technologies and Sustainability
-  - Designed a digital ecosystem framework leveraging technology to reduce food waste in Singapore.
-  - Conducted data analytics and stakeholder analysis to identify systemic inefficiencies and sustainability bottlenecks.
-  - Proposed technology-driven policy interventions for urban food waste management and resource optimization.
+  - Designed a data-driven digital ecosystem and smart food management framework (PantryPal) to address urban food waste and resource optimization bottlenecks in Singapore.
+  - Engineered real-time data analytics and carbon accounting models to track household consumption patterns, quantify CO₂ emission impacts, and identify systemic inefficiencies.
+  - Optimized technology usage to drive long-term sustainability, combining automated recipe recommendations, expiry reminders, and financial loss metrics to minimize food spoilage.
+  - Conducted multi-stakeholder analyses to propose technology-driven policy interventions and future IoT/barcode automation capabilities aimed at scaling household-level food waste reduction. 
+
+
 
 - **Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)** 
 
