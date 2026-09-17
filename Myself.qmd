@@ -3,15 +3,15 @@ title: "About Me"
 format: html
 ---
 
-Hi, I'm Kalpit Kulshrestha. I am a Data Scientist and Machine Learning Specialist focused on building intelligent systems that turn raw, complex data into practical business solutions. With a degree in Computer Science Engineering and a Master’s in IT in Business from Singapore Management University, my work spans deep learning, multimodal vision-language models, and scalable data engineering.
+Hi, I'm Kalpit Kulshrestha. I am a Data Scientist and Machine Learning Specialist focused on building intelligent systems that turn raw, complex data into practical business solutions. With a degree in *Computer Science Engineering* and a *Master’s in IT in Business* from *Singapore Management University*, my work spans deep learning, multimodal vision-language models, and scalable data engineering.
 
-My journey began with a strong foundation in computer engineering and digital market analysis, which sparked my passion for solving large-scale analytics problems. During my research work at SMU, I built directed graph models and statistical frameworks to evaluate global maritime port efficiency. Today, as a Data Analyst at Tribore Technologies, I design fine-tuned vision models like Qwen-VL to automate information extraction for driver mobility platforms, while managing BI and MI dashboards that guide daily business operations.  
+My journey began with a strong foundation in computer engineering and digital market analysis, which sparked my passion for solving large-scale analytics problems. During my research work at SMU, I built directed graph models and statistical frameworks to evaluate global maritime port efficiency. Today, as a *Data Consultant at Tribore Technologies*, I design fine-tuned vision models like Qwen-VL to automate information extraction for driver mobility platforms, while managing BI and MI dashboards that guide daily business operations.  
 
 Outside of real-time AI development, I specialize in end-to-end machine learning pipelines using tools like Python, PyTorch, SQL, Airflow, and Docker. Whether I am optimizing demand forecasting models, fine-tuning open-source LLMs through Hugging Face, or managing cloud data platforms on GCP, I thrive on bridging the gap between raw data and real-world impact. Feel free to explore my portfolio to see my latest projects, or reach out to connect.  
 
-I am passionate about **turning complex data into insights** that drive **business and operational decisions**.
+I am passionate about *turning complex data into insights* that drive *business and operational decisions*.
 
-Download my [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
+Download my [Resume](files\Kalpit_Kulshrestha_Resume.pdf){target="_blank"}
 
 ---
 
@@ -27,16 +27,16 @@ Download my [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
 
 ## 🛠 Skills
 
-- **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn, Transformer), R, HTML \
-- **Cloud & Data Platforms:** Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2), SAS Viya
-- **Databases:** MySQL
-- **Data Science & Machine Learning:** Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling
-- **Generative AI & LLMs:** Open-Source Models (Ollama, Hugging Face, Qwen2.5-VL/Qwen3-VL, InternVL), Google API Integration
-- **Data Visualization & Analytics:** SAS Viya, Looker Studio (Google Data Studio), Metabase
-- **Developer Tools & DevOps:** Git, GitHub, Docker, VS Code, NetBeans
-- **Collaboration & Design:** Jira, Confluence, Slack, Figma (UI/UX)
-- **Certifications:** AWS: cloud foundation, understanding prompt engineering, Introduction to Snowflake SQL,
-- **Volunteer work:** Senior volunteer in NASA SPACE APP CHALLENGE, Member of Management club and online promotion team at Galgotias, Senior Under Officer in National Cadet Corps (India) at school.
+- **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn, Transformer), R, HTML. \ 
+- **Cloud & Data Platforms:** Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2), SAS Viya \ 
+- **Databases:** MySQL \ 
+- **Data Science & Machine Learning:** Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling \ 
+- **Generative AI & LLMs:** Open-Source Models (Ollama, Hugging Face, Qwen2.5-VL/Qwen3-VL, InternVL), Google API Integration \ 
+- **Data Visualization & Analytics:** SAS Viya, Looker Studio (Google Data Studio), Metabase \ 
+- **Developer Tools & DevOps:** Git, GitHub, Docker, VS Code, NetBeans \ 
+- **Collaboration & Design:** Jira, Confluence, Slack, Figma (UI/UX) \ 
+- **Certifications:** AWS: cloud foundation, understanding prompt engineering, Introduction to Snowflake SQL, \ 
+- **Volunteer work:** Senior volunteer in NASA SPACE APP CHALLENGE, Member of Management club and online promotion team at Galgotias, Senior Under Officer in National Cadet Corps (India) at school. \ 
 
 ---
 
@@ -45,5 +45,5 @@ Download my [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
 <!--
 - Download my [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
 -->
-- Personal Email: [kalpitkulshrestha15@gmail.com](mailto: kalpitkulshrestha15@gmail.com)
+- Personal Email: [kalpitkulshrestha15@gmail.com](mailto: kalpitkulshrestha15@gmail.com) \ 
 - SMU Email: [kalpit.k.2024@mitb.smu.edu.sg](mailto: kalpit.k.2024@mitb.smu.edu.sg)
