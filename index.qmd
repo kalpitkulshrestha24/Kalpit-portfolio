@@ -9,4 +9,4 @@ format: html
 
 Data Consultant building BI dashboards and AI-driven automation — turning messy datasets into decisions people can act on.
 
-<img src="files/C5_143_DSC_0297.jpeg" class="grad_img" width="450">
+<img src="files/C5_143_DSC_0297.jpeg" class="grad_img" width="500">

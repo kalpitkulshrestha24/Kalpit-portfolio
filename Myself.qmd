@@ -3,19 +3,21 @@ title: "About Me"
 format: html
 ---
 
-**Hello friends,**
+Hi, I'm Kalpit Kulshrestha. I am a Data Scientist and Machine Learning Specialist focused on building intelligent systems that turn raw, complex data into practical business solutions. With a degree in Computer Science Engineering and a Master’s in IT in Business from Singapore Management University, my work spans deep learning, multimodal vision-language models, and scalable data engineering.
 
-As a **Data Consultant** at **Tribore Technology**, I specialise in architecting end-to-end data ecosystems from the ground up. From designing scalable data warehousing platforms to delivering Business Intelligence and Management Information capabilities, I help organisations move from raw data to real decisions — using tools like BigQuery, Looker, and the broader modern analytics stack.
+My journey began with a strong foundation in computer engineering and digital market analysis, which sparked my passion for solving large-scale analytics problems. During my research work at SMU, I built directed graph models and statistical frameworks to evaluate global maritime port efficiency. Today, as a Data Analyst at Tribore Technologies, I design fine-tuned vision models like Qwen-VL to automate information extraction for driver mobility platforms, while managing BI and MI dashboards that guide daily business operations.  
 
-I post-graduated from **Master of IT in Business (Data Science & Analytics)** student at **Singapore Management University (SMU)** with a strong background in **cloud computing, data analysis, and machine learning**.  
+Outside of real-time AI development, I specialize in end-to-end machine learning pipelines using tools like Python, PyTorch, SQL, Airflow, and Docker. Whether I am optimizing demand forecasting models, fine-tuning open-source LLMs through Hugging Face, or managing cloud data platforms on GCP, I thrive on bridging the gap between raw data and real-world impact. Feel free to explore my portfolio to see my latest projects, or reach out to connect.  
 
 I am passionate about **turning complex data into insights** that drive **business and operational decisions**.
+
+Download my [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
 
 ---
 
 ## 🎓 Education
 - **Singapore Management University (SMU)**  (August 2024 – January 2026) \
-    **Master of IT in Business (MITB)**, Major in Data Science & Analytics \
+        **Master of IT in Business (MITB)**, Major in Data Science & Analytics \
             Machine Learning Engineering, Applied Machine Learning, Data Science for business, Geospatial Analysis & Application, Customer Analysis & application.
 
 - **Bachelor of Technology in Computer Science and Engineering** (August 2018 - May 2022) \
@@ -25,8 +27,8 @@ I am passionate about **turning complex data into insights** that drive **busine
 
 ## 🛠 Skills
 
-- **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn), R, HTML \
-- **Cloud & Data Platforms:** Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2)
+- **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn, Transformer), R, HTML \
+- **Cloud & Data Platforms:** Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2), SAS Viya
 - **Databases:** MySQL
 - **Data Science & Machine Learning:** Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling
 - **Generative AI & LLMs:** Open-Source Models (Ollama, Hugging Face, Qwen2.5-VL/Qwen3-VL, InternVL), Google API Integration
@@ -40,7 +42,8 @@ I am passionate about **turning complex data into insights** that drive **busine
 
 
 ## 📫 Contact Me
-
-- [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
-- Email: kalpitkulshrestha15@gmail.com
-- Email: kalpit.k.2024@mitb.smu.edu.sg
+<!--
+- Download my [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
+-->
+- Personal Email: [kalpitkulshrestha15@gmail.com](mailto: kalpitkulshrestha15@gmail.com)
+- SMU Email: [kalpit.k.2024@mitb.smu.edu.sg](mailto: kalpit.k.2024@mitb.smu.edu.sg)

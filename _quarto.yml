@@ -9,7 +9,7 @@ website:
       - href: index.qmd
         text: Home
       - href: Myself.qmd
-        text: Myself
+        text: About Me
       - href: projects.qmd
         text: Projects
       - href: Career.qmd
@@ -28,6 +28,4 @@ format:
     css: styles.css
     toc: false
     page-layout: full
-
-
 
