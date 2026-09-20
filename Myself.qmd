@@ -12,18 +12,21 @@ Outside of real-time AI development, I specialize in end-to-end machine learning
 I am passionate about *turning complex data into insights* that drive *business and operational decisions*.
 
 <div class="cta-buttons">
-  <a href="files\Kalpit_Kulshrestha_Resume.pdf" class="btn btn-primary" download>Download Resume</a>
+  <a href="files\Kalpit_Kulshrestha_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">📄 View Resume</a>
 </div>
 
 ---
 
 ## 🎓 Education
-- **Singapore Management University (SMU)**  (August 2024 – January 2026) \
-        **Master of IT in Business (MITB)**, Major in Data Science & Analytics \
-            Machine Learning Engineering, Applied Machine Learning, Data Science for business, Geospatial Analysis & Application, Customer Analysis & application.
+###  **Singapore Management University (SMU)**  (August 2024 – January 2026) 
+**Master of IT in Business (MITB)**, Major in Data Science & Analytics \
+*Coursework*  : Machine Learning Engineering, Applied Machine Learning, Data Science for business, Geospatial Analysis & Application, Customer Analysis & application.
+\
 
-- **Bachelor of Technology in Computer Science and Engineering** (August 2018 - May 2022) \
-    Major in Cloud Computing & Virtualization 
+### **Galgotias University, India** (August 2018 - May 2022)
+**Bachelor of Technology in Computer Science and Engineering in Cloud Computing & Virtualization ** 
+\ 
+\
 
 ---
 
