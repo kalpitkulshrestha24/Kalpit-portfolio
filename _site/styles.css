@@ -7,13 +7,9 @@
   border-radius: 8px;
 }
 
-.index-text{
-  margin-top: 10px;
-}
-
 .grad_img {
     float: left;
-    max-width: 500px;
+    max-width: 600px;
     height: auto;
     display: block;
     margin: 10px 20px 20px auto;
@@ -68,4 +64,48 @@
   margin:  0 20px 20px 0;
   margin-left: 10px;
   border-radius: 20px;
+}
+
+
+/* Call-to-action buttons */
+.cta-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #2b5876, #4e4376);
+  color: #fff !important;
+  box-shadow: 0 4px 14px rgba(43, 88, 118, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(43, 88, 118, 0.45);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #2b5876 !important;
+  border: 2px solid #2b5876;
+}
+
+.btn-secondary:hover {
+  background: #2b5876;
+  color: #fff !important;
+  transform: translateY(-2px);
 }

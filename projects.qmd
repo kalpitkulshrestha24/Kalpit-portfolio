@@ -20,15 +20,7 @@ format: html
   - Led the USA–China "North-North" climate-crop analysis, combining Chi-Square and Random Forest results to confirm temperature as the dominant, cross-validated driver of yield sensitivity in both economies.
   - Translated statistical findings into actionable recommendations, including heat-tolerant maize/soybean strains (USA), drought-resistant crops (Australia), and precision irrigation (Brazil).
   - Reported model limitations transparently (R² = 0.23–0.28), highlighting that climate variables alone explain only ~25% of yield variance and calling for future work incorporating policy and technology factors.
-  - *Team Member*: Shubham Sinha, Ishaan Parmar, Pwint Phoo Thaw, Liu BingBing. Yi Haomeng
 
-
-<iframe src="files/Green Modern Agriculture Presentation.pdf#toolbar=0&navpanes=0" 
-        width="70%" height="400px" 
-        style="border: none; display: block; margin: 0 auto;">
-</iframe>
-
-\
 
 ### **Index Condition Pushdown Optimization (August 2024 – Nov 2024)** 
 
@@ -38,7 +30,7 @@ format: html
   - Improved system efficiency and scalability for large-scale analytical workloads.
 
 ### **Explanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)**
-![](files\ISSS602.png){.lightbox .isss602 width="450"}
+<!--![](files\ISSS602.png){.lightbox .isss602 width="450"}-->
 
   - Course: ISSS602 - Data Analytics Lab
   - Investigated gender-based gaps in digital financial service adoption across Uganda using the 2023 FinScope Survey (Bank of Uganda, Financial Sector Deepening Uganda), covering adults aged 16+.
@@ -53,15 +45,13 @@ format: html
   - Translated findings into two policy recommendations — expanding rural access points to reduce registration friction, and leveraging community ambassadors/social proof to close the awareness gap for women — while flagging data limitations around cultural and household-level financial dynamics.
 
 ### **Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)** 
-![](files\Figma Design.png){.lightbox .figma-float width="500"}
+<!--![](files\Figma Design.png){.lightbox .figma-float width="500"}-->
 
   - Course: Digital Technologies and Sustainability
   - Designed a data-driven digital ecosystem and smart food management framework (PantryPal) to address urban food waste and resource optimization bottlenecks in Singapore.
   - Engineered real-time data analytics and carbon accounting models to track household consumption patterns, quantify CO₂ emission impacts, and identify systemic inefficiencies.
   - Optimized technology usage to drive long-term sustainability, combining automated recipe recommendations, expiry reminders, and financial loss metrics to minimize food spoilage.
   - Conducted multi-stakeholder analyses to propose technology-driven policy interventions and future IoT/barcode automation capabilities aimed at scaling household-level food waste reduction. 
-
-
 
 ### **Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)** 
 

@@ -34,7 +34,7 @@ format: html
     (b) Liability of Foreignness, which examines foreign maritime firms operating in the United States, where I supported the project by cleaning and preparing datasets during its preliminary stage with Copenhagen Business School, Denmark
         This experience strengthened my data analysis and research skills within the maritime and logistics domain. research papers and reports for the maritime sector.
 
-![](files/Internship - SMU Academic Research Poster.png){.lightbox .profile-float width="400px"}
+<!--![](files/Internship - SMU Academic Research Poster.png){.lightbox .profile-float width="400px"}-->
 
 **Research Highlights:**
 

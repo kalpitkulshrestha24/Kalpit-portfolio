@@ -11,7 +11,9 @@ Outside of real-time AI development, I specialize in end-to-end machine learning
 
 I am passionate about *turning complex data into insights* that drive *business and operational decisions*.
 
-Download my [Resume](files\Kalpit_Kulshrestha_Resume.pdf){target="_blank"}
+<div class="cta-buttons">
+  <a href="files\Kalpit_Kulshrestha_Resume.pdf" class="btn btn-primary" download>Download Resume</a>
+</div>
 
 ---
 
