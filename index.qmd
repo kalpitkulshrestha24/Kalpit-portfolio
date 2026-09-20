@@ -3,10 +3,26 @@ title: "Vision >> Passion >> Action"
 format: html
 ---
 
+```{=html}
+<style>
+#title-block-header {
+  display: none;
+}
+</style>
+```
+
+<img src="files/C5_143_DSC_0297.jpeg" class="grad_img" width="500">
+<!--
 <img src="files/convo2026.png" class="profile-float" width="350">
+-->
+\
+\
 
 **Data is only as powerful as the infrastructure behind it — and that's exactly what I build.**
 
 Data Consultant building BI dashboards and AI-driven automation — turning messy datasets into decisions people can act on.
 
+
+<!--
 <img src="files/C5_143_DSC_0297.jpeg" class="grad_img" width="500">
+-->

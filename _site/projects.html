@@ -159,67 +159,105 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="tabset-margin-container"></div><div class="panel-tabset">
+<div class="tabset-margin-container"></div><div class="panel-tabset project-cont">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><strong>Postgraduate Projects</strong></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><strong>Undergraduate Projects</strong></a></li></ul>
-<div class="tab-content">
+<div class="tab-content project-cont">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
-<ul>
-<li><p><strong>Climate Change Impact on Agriculture (August 2024 – Nov 2024)</strong></p>
+<section id="climate-change-impact-on-agriculture-august-2024-nov-2024" class="level3">
+<h3 class="anchored" data-anchor-id="climate-change-impact-on-agriculture-august-2024-nov-2024"><strong>Climate Change Impact on Agriculture (August 2024 – Nov 2024)</strong></h3>
 <ul>
 <li>Course: IS630 - Statitical Thinking for Data Science</li>
-<li>Conducted exploratory and predictive data analysis on global crop yield trends to evaluate the impact of climate change.</li>
-<li>Analysed multi-country datasets (Russia, India, USA, and Australia) to identify regional yield variations and sustainability challenges.</li>
-<li>Delivered actionable insights to support climate-resilient agricultural policy planning.</li>
-</ul></li>
-<li><p><strong>Index Condition Pushdown Optimization (August 2024 – Nov 2024)</strong></p>
+<li>Conducted a 32-year longitudinal analysis (1990–2022) of climate and agricultural data across USA, Australia, Brazil, and China, pairing countries by hemisphere and land area to isolate true climate effects on crop yield.</li>
+<li>Merged and engineered 4 datasets (Kaggle + Our World in Data) on country/year keys, deriving a Hemisphere variable to enable North–South comparative analysis.</li>
+<li>Analyzed correlations between crop yield and economic impact (r = 0.71–0.73) and precipitation (r ≈ 0.04–0.06), revealing that irrigation infrastructure, not rainfall, drives yield stability in the USA.</li>
+<li>Executed Chi-Square tests on temperature-anomaly vs.&nbsp;crop-yield categories, identifying statistically significant associations in the USA (χ²=18.44, p=0.001) and China (χ²=7.74, p=0.043), but not in Australia or Brazil.</li>
+<li>Built and validated Random Forest models per country, consistently identifying Average Temperature as the #1 yield predictor (33–40% importance) across all four nations.</li>
+<li>Applied Shapiro-Wilk and Kruskal-Wallis H tests after confirming non-normal yield distributions, uncovering highly significant yield differences across temperature bands in every country (p-values as low as 1.0e-60).</li>
+<li>Identified a consistent pattern where yields peak at moderate temperatures and decline at both extremes, with cold conditions hurting productivity more than heat.</li>
+<li>Led the USA–China “North-North” climate-crop analysis, combining Chi-Square and Random Forest results to confirm temperature as the dominant, cross-validated driver of yield sensitivity in both economies.</li>
+<li>Translated statistical findings into actionable recommendations, including heat-tolerant maize/soybean strains (USA), drought-resistant crops (Australia), and precision irrigation (Brazil).</li>
+<li>Reported model limitations transparently (R² = 0.23–0.28), highlighting that climate variables alone explain only ~25% of yield variance and calling for future work incorporating policy and technology factors.</li>
+<li><em>Team Member</em>: Shubham Sinha, Ishaan Parmar, Pwint Phoo Thaw, Liu BingBing. Yi Haomeng</li>
+</ul>
+<iframe src="files/Green Modern Agriculture Presentation.pdf#toolbar=0&amp;navpanes=0" width="70%" height="400px" style="border: none; display: block; margin: 0 auto;">
+</iframe>
+<p><br>
+</p>
+</section>
+<section id="index-condition-pushdown-optimization-august-2024-nov-2024" class="level3">
+<h3 class="anchored" data-anchor-id="index-condition-pushdown-optimization-august-2024-nov-2024"><strong>Index Condition Pushdown Optimization (August 2024 – Nov 2024)</strong></h3>
 <ul>
 <li>Course: ISSS625 - Query processing &amp; optimization</li>
 <li>Implemented Index Condition Pushdown (ICP) to enhance database query performance and reduce unnecessary data retrievals.</li>
 <li>Optimized query execution speed by up to 40% by filtering data at the storage engine level.</li>
 <li>Improved system efficiency and scalability for large-scale analytical workloads.</li>
-</ul></li>
-<li><p><strong>Explanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)</strong></p>
+</ul>
+</section>
+<section id="explanatory-analysis-of-gender-disparities-in-digital-financial-access-uganda-august-2024-nov-2024" class="level3">
+<h3 class="anchored" data-anchor-id="explanatory-analysis-of-gender-disparities-in-digital-financial-access-uganda-august-2024-nov-2024"><strong>Explanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)</strong></h3>
+<p><a href="files\ISSS602.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="files\ISSS602.png" class="isss602 img-fluid" width="450"></a></p>
 <ul>
 <li>Course: ISSS602 - Data Analytics Lab</li>
-<li>Performed statistical and regression analysis to investigate gender-based gaps in access to digital financial services.</li>
-<li>Identified key demographic and socio-economic barriers limiting women’s participation in digital finance.</li>
-<li>Proposed data-driven recommendations for gender-inclusive financial policies and development programs.</li>
-<li>Tools &amp; Technologies: Python, SAS Viya</li>
-</ul></li>
-<li><p><strong>Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)</strong></p></li>
+<li>Investigated gender-based gaps in digital financial service adoption across Uganda using the 2023 FinScope Survey (Bank of Uganda, Financial Sector Deepening Uganda), covering adults aged 16+.</li>
+<li>Engineered a custom outcome metric — the Digital Financial Access Ratio (DFAR) — calculated as digital services used over digital services offered, then binarized into an adoption flag for modeling.</li>
+<li>Filtered 36 candidate variables down to 25 statistically relevant predictors to eliminate multicollinearity, applying stepwise selection to isolate significant drivers at a 5% significance threshold.</li>
+<li>Built three parallel multiple linear regression models — overall, male-only, and female-only — to capture how sociocultural and economic factors differentially shape adoption by gender.</li>
+<li>Validated model robustness via a 40/30/30 train-validation-test partitioning strategy, achieving C-statistics of 0.989 (training), 0.978 (validation), and 0.982 (test) on the overall model.</li>
+<li>Benchmarked performance across models, identifying the male model as the strongest fit (R² = 0.69, AICC = 190) versus female (R² = 0.68) and overall (R² = 0.67) models.</li>
+<li>Confirmed overall model significance at p &lt; 0.000001, establishing that mobile wallet awareness, e-transfer familiarity, marital status, urban/rural residence, and occupation meaningfully predict adoption.</li>
+<li>Uncovered a key gender asymmetry: mobile money wallet awareness drove adoption more strongly for females (β = 7.52) than males (β = 5.28), while electronic transfer experience drove male adoption more (β = 10.06 vs.&nbsp;7.03 for females).</li>
+<li>Revealed behavioral segmentation within the female population — monogamously married women showed the highest adoption rates, while single, cohabiting, and divorced women lagged, pointing to socioeconomic rather than purely gender-based drivers.</li>
+<li>Translated findings into two policy recommendations — expanding rural access points to reduce registration friction, and leveraging community ambassadors/social proof to close the awareness gap for women — while flagging data limitations around cultural and household-level financial dynamics.</li>
 </ul>
-<p><a href="files\Figma Design.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="files\Figma Design.png" class="figma-float img-fluid" width="500"></a></p>
+</section>
+<section id="digital-technology-for-sustainability-reducing-food-waste-in-singapore-nov-2024-dec-2024" class="level3">
+<h3 class="anchored" data-anchor-id="digital-technology-for-sustainability-reducing-food-waste-in-singapore-nov-2024-dec-2024"><strong>Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)</strong></h3>
+<p><a href="files\Figma Design.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="files\Figma Design.png" class="figma-float img-fluid" width="500"></a></p>
 <ul>
-<li><p>Course: Digital Technologies and Sustainability</p></li>
-<li><p>Designed a data-driven digital ecosystem and smart food management framework (PantryPal) to address urban food waste and resource optimization bottlenecks in Singapore.</p></li>
-<li><p>Engineered real-time data analytics and carbon accounting models to track household consumption patterns, quantify CO₂ emission impacts, and identify systemic inefficiencies.</p></li>
-<li><p>Optimized technology usage to drive long-term sustainability, combining automated recipe recommendations, expiry reminders, and financial loss metrics to minimize food spoilage.</p></li>
-<li><p>Conducted multi-stakeholder analyses to propose technology-driven policy interventions and future IoT/barcode automation capabilities aimed at scaling household-level food waste reduction.</p></li>
-<li><p><strong>Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)</strong></p>
+<li>Course: Digital Technologies and Sustainability</li>
+<li>Designed a data-driven digital ecosystem and smart food management framework (PantryPal) to address urban food waste and resource optimization bottlenecks in Singapore.</li>
+<li>Engineered real-time data analytics and carbon accounting models to track household consumption patterns, quantify CO₂ emission impacts, and identify systemic inefficiencies.</li>
+<li>Optimized technology usage to drive long-term sustainability, combining automated recipe recommendations, expiry reminders, and financial loss metrics to minimize food spoilage.</li>
+<li>Conducted multi-stakeholder analyses to propose technology-driven policy interventions and future IoT/barcode automation capabilities aimed at scaling household-level food waste reduction.</li>
+</ul>
+</section>
+<section id="multimodal-emotional-sentiment-analysis-jan-2025-april-2025" class="level3">
+<h3 class="anchored" data-anchor-id="multimodal-emotional-sentiment-analysis-jan-2025-april-2025"><strong>Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)</strong></h3>
 <ul>
 <li>Course: CS610 - Applied Machine Learning (AML)</li>
-<li>Processed multimodal data (text and audio) using tokenization and MFCC feature extraction to detect emotional sentiment.</li>
-<li>Trained and optimized CNN, LSTM, and Transformer models, improving classification accuracy by over 15%.</li>
-<li>Delivered a high-performance deep learning pipeline for emotion recognition and sentiment understanding.</li>
-<li>Contributed to data loading and transformation pipelines for both text and audio data, applying MFCC feature extraction to prepare inputs for machine learning models.</li>
-<li>Built and evaluated classification models (Random Forest, Naive Bayes, CNN), focusing on measuring and improving accuracy and precision.</li>
-<li>Presented project findings and results on the final day of the program.</li>
-</ul></li>
-<li><p><strong>Enhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)</strong></p>
+<li>Built a multimodal emotion recognition pipeline on the MELD dataset (1,400 dialogues, 13,000 utterances), extracting text features via BERT and audio features via Wav2Vec2 and MFCC.</li>
+<li>Fused text and audio features using attention pooling and learned attention mechanisms for improved cross-modal representation.</li>
+<li>Benchmarked seven baseline classifiers (Random Forest, CNN, Naive Bayes) to establish performance baselines.</li>
+<li>Developed a BiLSTM architecture with GELU-activated MLP layers and dropout regularization for utterance-level classification.</li>
+<li>Built a hierarchical ensemble with weighted soft voting and a rare-class detector, improving fear recall from 0% to 14% and disgust recall from 0% to 9%.</li>
+<li>Achieved 65% weighted-average accuracy, outperforming the reported DialogueRNN benchmark (64% vs.&nbsp;60.25%).</li>
+</ul>
+</section>
+<section id="enhancing-hotel-revenue-through-data-driven-insights-jan-2025-april-2025" class="level3">
+<h3 class="anchored" data-anchor-id="enhancing-hotel-revenue-through-data-driven-insights-jan-2025-april-2025"><strong>Enhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)</strong></h3>
 <ul>
 <li>Course: Data Science for business</li>
-<li>Developed data models to identify revenue-growth opportunities while maintaining service quality.</li>
-<li>Applied predictive analytics to uncover factors influencing customer satisfaction and retention.</li>
-<li>Proposed a strategic revenue management framework that improved profitability and long-term competitiveness.</li>
-</ul></li>
-<li><p><strong>Stock Portfolio Analysis &amp; Risk Management (April 2025 – June 2025)</strong></p>
+<li>Data: 48-room, 4-type hotel; PMS data Feb 2023–Feb 2025; goal shifted from cost-cutting to revenue growth.</li>
+<li>Pricing elasticity: Regression ranked room types by ADR-sensitivity (occupancy vs.&nbsp;revenue: R²=70.7%; ADR vs.&nbsp;occupancy weak, -0.59%).</li>
+<li>Price optimization: L-BFGS-B algorithm found optimal ADR per room type (±50% bound) ~ 18–64% revenue gain.</li>
+<li>Demand forecasting: Random Forest predicted booking probability by season/weekday, adjusted by precision → tiered price multipliers → +8.07% revenue.</li>
+<li>Cancellation analysis: Regression showed each cancellation raises occupancy 0.5%, ADR, and revenue (hotel already reprices reactively).</li>
+<li>Overbooking strategy: T-test confirmed +6.23% revenue from overbooking; XGBoost forecasts cancellations to set a dynamic overbooking limit (15-day rolling update).</li>
+<li>Customer segmentation: K-means clustering (stay duration + spend) → 3 guest segments (budget, high-value, mid-spend) by channel/payment.</li>
+<li>Retention testing: Simulated A/B test (control vs.&nbsp;discounted group, iterative 5–20% rates) with t-test on 90-day repeat bookings to measure discount impact on loyalty.</li>
+</ul>
+</section>
+<section id="stock-portfolio-analysis-risk-management-april-2025-june-2025" class="level3">
+<h3 class="anchored" data-anchor-id="stock-portfolio-analysis-risk-management-april-2025-june-2025"><strong>Stock Portfolio Analysis &amp; Risk Management (April 2025 – June 2025)</strong></h3>
 <ul>
 <li>Course: Spreadsheet modeling for Descision Making</li>
 <li>Built an Excel-based financial simulation tool using What-If Analysis and Solver to optimize investment portfolios.</li>
 <li>Analyzed risk–return trade-offs to support informed decision-making.</li>
 <li>Improved understanding of portfolio diversification and financial performance forecasting.</li>
-</ul></li>
-<li><p><strong>Optimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)</strong></p>
+</ul>
+</section>
+<section id="optimizing-retail-replenishment-production-ready-ml-pipeline-for-stock-replenishmentseptember-2025-november-2025" class="level3">
+<h3 class="anchored" data-anchor-id="optimizing-retail-replenishment-production-ready-ml-pipeline-for-stock-replenishmentseptember-2025-november-2025"><strong>Optimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)</strong></h3>
 <ul>
 <li>Course: CS611 - Machine Learning Engineering (MLE)</li>
 <li>Developed an end-to-end machine learning pipeline to forecast weekly item-level demand per store, addressing retail stockout and overstock challenges.</li>
@@ -227,27 +265,43 @@ ul.task-list li input[type="checkbox"] {
 <li>Automated data ingestion, feature processing, training, and batch inference using Airflow and Docker, following a production-ready Medallion architecture.</li>
 <li>Designed inventory replenishment logic combining predicted demand, lead time, safety stock, and business constraints (storage capacity, shelf life).</li>
 <li>Implemented model and business monitoring (RMSE, MAPE, stock-out and overstock rates, drift detection) to support continuous improvement and data-driven decisions.</li>
-</ul></li>
 </ul>
+</section>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<section id="covid-19-dashboard-august-2020-may-2021" class="level3">
+<h3 class="anchored" data-anchor-id="covid-19-dashboard-august-2020-may-2021"><strong>COVID-19 Dashboard (August 2020 – May 2021)</strong></h3>
 <ul>
-<li><p><strong>COVID-19 Dashboard (August 2020 – May 2021)</strong></p>
-<p>• Designed and deployed an interactive dashboard to visualize COVID-19 trends using geospatial and temporal data for research analysis.<br>
-• Utilized Python (Pandas, NumPy, Matplotlib) and Folium in Jupyter Notebook to generate dynamic maps and analytical insights.<br>
-• Improved data accessibility for researchers by providing real-time, map-based pandemic tracking.<br>
-</p></li>
-<li><p><strong>OurApp – Node.js-based Content Sharing Website (August 2021 – May 2022)</strong></p>
-<p>• Developed a full-stack web application enabling users to post and share creative content such as poems and short writings.<br>
-• Built using HTML, CSS, JavaScript, and Node.js for seamless front-end and back-end integration.<br>
-• Published a related paper in the International Journal of Innovation Science and Research Technology, showcasing project innovation.<br>
-</p></li>
-<li><p><strong>Blood Bank Management System : Personal project</strong></p>
-<p>• Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks.<br>
-• Tools &amp; Technologies: Java, NetBeans IDE.<br>
-• Enhanced operational efficiency by digitizing manual record-keeping processes.<br>
-</p></li>
+<li>Designed and deployed an interactive dashboard to visualize COVID-19 trends using geospatial and temporal data for research analysis.<br>
+</li>
+<li>Utilized Python (Pandas, NumPy, Matplotlib) and Folium in Jupyter Notebook to generate dynamic maps and analytical insights.<br>
+</li>
+<li>Improved data accessibility for researchers by providing real-time, map-based pandemic tracking.<br>
+</li>
 </ul>
+</section>
+<section id="ourapp-node.js-based-content-sharing-website-august-2021-may-2022" class="level3">
+<h3 class="anchored" data-anchor-id="ourapp-node.js-based-content-sharing-website-august-2021-may-2022"><strong>OurApp – Node.js-based Content Sharing Website (August 2021 – May 2022)</strong></h3>
+<ul>
+<li>Developed a full-stack web application enabling users to post and share creative content such as poems and short writings.<br>
+</li>
+<li>Built using HTML, CSS, JavaScript, and Node.js for seamless front-end and back-end integration.<br>
+</li>
+<li>Published a related paper in the International Journal of Innovation Science and Research Technology, showcasing project innovation.<br>
+</li>
+</ul>
+</section>
+<section id="blood-bank-management-system-personal-project" class="level3">
+<h3 class="anchored" data-anchor-id="blood-bank-management-system-personal-project"><strong>Blood Bank Management System : Personal project</strong></h3>
+<ul>
+<li>Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks.<br>
+</li>
+<li>Tools &amp; Technologies: Java, NetBeans IDE.<br>
+</li>
+<li>Enhanced operational efficiency by digitizing manual record-keeping processes.<br>
+</li>
+</ul>
+</section>
 </div>
 </div>
 </div>

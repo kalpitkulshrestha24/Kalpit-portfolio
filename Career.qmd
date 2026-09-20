@@ -1,7 +1,6 @@
 ---
 title: "Career Journey"
 format: html
-lightbox: true
 ---
 
 ### **Tribore Technologies PVT LTD**                   

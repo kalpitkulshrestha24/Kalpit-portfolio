@@ -3,34 +3,56 @@ title: "Projects"
 format: html
 ---
 
-::: {.panel-tabset}
+::: {.panel-tabset .project-cont}
 
 # **Postgraduate Projects**
 
-- **Climate Change Impact on Agriculture (August 2024 – Nov 2024)** 
+### **Climate Change Impact on Agriculture (August 2024 – Nov 2024)** 
 
   - Course: IS630 - Statitical Thinking for Data Science
-  - Conducted exploratory and predictive data analysis on global crop yield trends to evaluate the impact of climate change.
-  - Analysed multi-country datasets (Russia, India, USA, and Australia) to identify regional yield variations and sustainability challenges.
-  - Delivered actionable insights to support climate-resilient agricultural policy planning.
+  - Conducted a 32-year longitudinal analysis (1990–2022) of climate and agricultural data across USA, Australia, Brazil, and China, pairing countries by hemisphere and land area to isolate true climate effects on crop yield.
+  - Merged and engineered 4 datasets (Kaggle + Our World in Data) on country/year keys, deriving a Hemisphere variable to enable North–South comparative analysis.
+  - Analyzed correlations between crop yield and economic impact (r = 0.71–0.73) and precipitation (r ≈ 0.04–0.06), revealing that irrigation infrastructure, not rainfall, drives yield stability in the USA.
+  - Executed Chi-Square tests on temperature-anomaly vs. crop-yield categories, identifying statistically significant associations in the USA (χ²=18.44, p=0.001) and China (χ²=7.74, p=0.043), but not in Australia or Brazil.
+  - Built and validated Random Forest models per country, consistently identifying Average Temperature as the #1 yield predictor (33–40% importance) across all four nations.
+  - Applied Shapiro-Wilk and Kruskal-Wallis H tests after confirming non-normal yield distributions, uncovering highly significant yield differences across temperature bands in every country (p-values as low as 1.0e-60).
+  - Identified a consistent pattern where yields peak at moderate temperatures and decline at both extremes, with cold conditions hurting productivity more than heat.
+  - Led the USA–China "North-North" climate-crop analysis, combining Chi-Square and Random Forest results to confirm temperature as the dominant, cross-validated driver of yield sensitivity in both economies.
+  - Translated statistical findings into actionable recommendations, including heat-tolerant maize/soybean strains (USA), drought-resistant crops (Australia), and precision irrigation (Brazil).
+  - Reported model limitations transparently (R² = 0.23–0.28), highlighting that climate variables alone explain only ~25% of yield variance and calling for future work incorporating policy and technology factors.
+  - *Team Member*: Shubham Sinha, Ishaan Parmar, Pwint Phoo Thaw, Liu BingBing. Yi Haomeng
 
-- **Index Condition Pushdown Optimization (August 2024 – Nov 2024)** 
+
+<iframe src="files/Green Modern Agriculture Presentation.pdf#toolbar=0&navpanes=0" 
+        width="70%" height="400px" 
+        style="border: none; display: block; margin: 0 auto;">
+</iframe>
+
+\
+
+### **Index Condition Pushdown Optimization (August 2024 – Nov 2024)** 
 
   - Course: ISSS625 - Query processing & optimization
   - Implemented Index Condition Pushdown (ICP) to enhance database query performance and reduce unnecessary data retrievals.
   - Optimized query execution speed by up to 40% by filtering data at the storage engine level.
   - Improved system efficiency and scalability for large-scale analytical workloads.
 
-- **Explanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)**
+### **Explanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)**
+![](files\ISSS602.png){.lightbox .isss602 width="450"}
 
   - Course: ISSS602 - Data Analytics Lab
-  - Performed statistical and regression analysis to investigate gender-based gaps in access to digital financial services.
-  - Identified key demographic and socio-economic barriers limiting women’s participation in digital finance.
-  - Proposed data-driven recommendations for gender-inclusive financial policies and development programs.
-  - Tools & Technologies: Python, SAS Viya
+  - Investigated gender-based gaps in digital financial service adoption across Uganda using the 2023 FinScope Survey (Bank of Uganda, Financial Sector Deepening Uganda), covering adults aged 16+.
+  - Engineered a custom outcome metric — the Digital Financial Access Ratio (DFAR) — calculated as digital services used over digital services offered, then binarized into an adoption flag for modeling.
+  - Filtered 36 candidate variables down to 25 statistically relevant predictors to eliminate multicollinearity, applying stepwise selection to isolate significant drivers at a 5% significance threshold.
+  - Built three parallel multiple linear regression models — overall, male-only, and female-only — to capture how sociocultural and economic factors differentially shape adoption by gender.
+  - Validated model robustness via a 40/30/30 train-validation-test partitioning strategy, achieving C-statistics of 0.989 (training), 0.978 (validation), and 0.982 (test) on the overall model.
+  - Benchmarked performance across models, identifying the male model as the strongest fit (R² = 0.69, AICC = 190) versus female (R² = 0.68) and overall (R² = 0.67) models.
+  - Confirmed overall model significance at p < 0.000001, establishing that mobile wallet awareness, e-transfer familiarity, marital status, urban/rural residence, and occupation meaningfully predict adoption.
+  - Uncovered a key gender asymmetry: mobile money wallet awareness drove adoption more strongly for females (β = 7.52) than males (β = 5.28), while electronic transfer experience drove male adoption more (β = 10.06 vs. 7.03 for females).
+  - Revealed behavioral segmentation within the female population — monogamously married women showed the highest adoption rates, while single, cohabiting, and divorced women lagged, pointing to socioeconomic rather than purely gender-based drivers.
+  - Translated findings into two policy recommendations — expanding rural access points to reduce registration friction, and leveraging community ambassadors/social proof to close the awareness gap for women — while flagging data limitations around cultural and household-level financial dynamics.
 
-- **Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)** 
-
+### **Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)** 
 ![](files\Figma Design.png){.lightbox .figma-float width="500"}
 
   - Course: Digital Technologies and Sustainability
@@ -41,31 +63,36 @@ format: html
 
 
 
-- **Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)** 
+### **Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)** 
 
   - Course: CS610 - Applied Machine Learning (AML)
-  - Processed multimodal data (text and audio) using tokenization and MFCC feature extraction to detect emotional sentiment.
-  - Trained and optimized CNN, LSTM, and Transformer models, improving classification accuracy by over 15%.
-  - Delivered a high-performance deep learning pipeline for emotion recognition and sentiment understanding.
-  - Contributed to data loading and transformation pipelines for both text and audio data, applying MFCC feature extraction to prepare inputs for machine learning models.
-  - Built and evaluated classification models (Random Forest, Naive Bayes, CNN), focusing on measuring and improving accuracy and precision.
-  - Presented project findings and results on the final day of the program.
+  - Built a multimodal emotion recognition pipeline on the MELD dataset (1,400 dialogues, 13,000 utterances), extracting text features via BERT and audio features via Wav2Vec2 and MFCC.
+  - Fused text and audio features using attention pooling and learned attention mechanisms for improved cross-modal representation.
+  - Benchmarked seven baseline classifiers (Random Forest, CNN, Naive Bayes) to establish performance baselines.
+  - Developed a BiLSTM architecture with GELU-activated MLP layers and dropout regularization for utterance-level classification.
+  - Built a hierarchical ensemble with weighted soft voting and a rare-class detector, improving fear recall from 0% to 14% and disgust recall from 0% to 9%.
+  - Achieved 65% weighted-average accuracy, outperforming the reported DialogueRNN benchmark (64% vs. 60.25%).
 
-- **Enhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)** 
+### **Enhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)** 
 
   - Course: Data Science for business
-  - Developed data models to identify revenue-growth opportunities while maintaining service quality.
-  - Applied predictive analytics to uncover factors influencing customer satisfaction and retention.
-  - Proposed a strategic revenue management framework that improved profitability and long-term competitiveness.
+  - Data: 48-room, 4-type hotel; PMS data Feb 2023–Feb 2025; goal shifted from cost-cutting to revenue growth.
+  - Pricing elasticity: Regression ranked room types by ADR-sensitivity (occupancy vs. revenue: R²=70.7%; ADR vs. occupancy weak, -0.59%).
+  - Price optimization: L-BFGS-B algorithm found optimal ADR per room type (±50% bound) ~ 18–64% revenue gain.
+  - Demand forecasting: Random Forest predicted booking probability by season/weekday, adjusted by precision → tiered price multipliers → +8.07% revenue.
+  - Cancellation analysis: Regression showed each cancellation raises occupancy 0.5%, ADR, and revenue (hotel already reprices reactively).
+  - Overbooking strategy: T-test confirmed +6.23% revenue from overbooking; XGBoost forecasts cancellations to set a dynamic overbooking limit (15-day rolling update).
+  - Customer segmentation: K-means clustering (stay duration + spend) → 3 guest segments (budget, high-value, mid-spend) by channel/payment.
+  - Retention testing: Simulated A/B test (control vs. discounted group, iterative 5–20% rates) with t-test on 90-day repeat bookings to measure discount impact on loyalty.
 
-- **Stock Portfolio Analysis & Risk Management (April 2025 – June 2025)**
+### **Stock Portfolio Analysis & Risk Management (April 2025 – June 2025)**
 
   - Course: Spreadsheet modeling for Descision Making
   - Built an Excel-based financial simulation tool using What-If Analysis and Solver to optimize investment portfolios.
   - Analyzed risk–return trade-offs to support informed decision-making.
   - Improved understanding of portfolio diversification and financial performance forecasting.
 
-- **Optimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)**
+### **Optimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)**
 
   - Course: CS611 - Machine Learning Engineering (MLE)
   - Developed an end-to-end machine learning pipeline to forecast weekly item-level demand per store, addressing retail stockout and overstock challenges.
@@ -76,22 +103,22 @@ format: html
 
 # **Undergraduate Projects**
 
-- **COVID-19 Dashboard (August 2020 – May 2021)**
+### **COVID-19 Dashboard (August 2020 – May 2021)**
 
-    • Designed and deployed an interactive dashboard to visualize COVID-19 trends using geospatial and temporal data for research analysis. \
-    • Utilized Python (Pandas, NumPy, Matplotlib) and Folium in Jupyter Notebook to generate dynamic maps and analytical insights. \
-    • Improved data accessibility for researchers by providing real-time, map-based pandemic tracking.\
+  - Designed and deployed an interactive dashboard to visualize COVID-19 trends using geospatial and temporal data for research analysis. \
+  - Utilized Python (Pandas, NumPy, Matplotlib) and Folium in Jupyter Notebook to generate dynamic maps and analytical insights. \
+  - Improved data accessibility for researchers by providing real-time, map-based pandemic tracking.\
 
-- **OurApp – Node.js-based Content Sharing Website (August 2021 – May 2022)** 
+### **OurApp – Node.js-based Content Sharing Website (August 2021 – May 2022)** 
 
-    • Developed a full-stack web application enabling users to post and share creative content such as poems and short writings. \
-    • Built using HTML, CSS, JavaScript, and Node.js for seamless front-end and back-end integration. \
-    • Published a related paper in the International Journal of Innovation Science and Research Technology, showcasing project innovation.\
+  - Developed a full-stack web application enabling users to post and share creative content such as poems and short writings. \
+  - Built using HTML, CSS, JavaScript, and Node.js for seamless front-end and back-end integration. \
+  - Published a related paper in the International Journal of Innovation Science and Research Technology, showcasing project innovation.\
 
-- **Blood Bank Management System : Personal project** 
+### **Blood Bank Management System : Personal project** 
 
-    • Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks. \
-    • Tools & Technologies: Java, NetBeans IDE. \
-    • Enhanced operational efficiency by digitizing manual record-keeping processes.\
+  - Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks. \
+  - Tools & Technologies: Java, NetBeans IDE. \
+  - Enhanced operational efficiency by digitizing manual record-keeping processes.\
 
-:::
+::: 

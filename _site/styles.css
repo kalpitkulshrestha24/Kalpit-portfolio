@@ -7,11 +7,16 @@
   border-radius: 8px;
 }
 
+.index-text{
+  margin-top: 10px;
+}
+
 .grad_img {
-    max-width: 450px;
+    float: left;
+    max-width: 500px;
     height: auto;
     display: block;
-    margin: 10px auto 20px auto;
+    margin: 10px 20px 20px auto;
     border-radius: 8px;
 }
 
@@ -48,6 +53,18 @@
 
 .figma-float {
   float: left;        /* or right */
+  margin:  0 20px 20px 0;
+  margin-left: 0px;
+  border-radius: 20px;
+}
+
+.project-cont{
+  border-radius: 0px;
+  border-color: white;
+}
+
+.isss602{
+  float: right;        /* or right */
   margin:  0 20px 20px 0;
   margin-left: 10px;
   border-radius: 20px;
