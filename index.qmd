@@ -1,5 +1,5 @@
 ---
-title: "Vision >> Passion >> Action"
+title: "Home"
 format: html
 ---
 
@@ -13,11 +13,6 @@ format: html
 
 <img src="files/C5_143_DSC_0297.jpeg" class="grad_img" width="600">
 
-<!--
-below image is hidden for reson
-
-<img src="files/convo2026.png" class="profile-float" width="350">
--->
 \
 \
 **DATA CONSULTANT | SMU SCIS GRADUATE | MITB**
@@ -25,8 +20,9 @@ below image is hidden for reson
 
 Data is only as powerful as the infrastructure behind it — and that's exactly what I build.
 
-Data Consultant building BI dashboards and AI-driven automation — turning messy datasets into decisions people can act on.
+I am passionate about *turning complex data into insights* that drive *business and operational decisions*
 
+*Vision  |  Passion |  Action*
 
 <div class="cta-buttons">
   <a href="files\Kalpit_Kulshrestha_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">📄 View Resume</a>
@@ -34,7 +30,3 @@ Data Consultant building BI dashboards and AI-driven automation — turning mess
   <a href="projects.qmd" class="btn btn-secondary">View Projects →</a>
 </div>
 
-
-<!--
-<img src="files/C5_143_DSC_0297.jpeg" class="grad_img" width="500">
--->

@@ -7,6 +7,8 @@ format: html
 
 # **Postgraduate Projects**
 
+---
+
 ### **Climate Change Impact on Agriculture (August 2024 – Nov 2024)** 
 
   - Course: IS630 - Statitical Thinking for Data Science
@@ -21,6 +23,7 @@ format: html
   - Translated statistical findings into actionable recommendations, including heat-tolerant maize/soybean strains (USA), drought-resistant crops (Australia), and precision irrigation (Brazil).
   - Reported model limitations transparently (R² = 0.23–0.28), highlighting that climate variables alone explain only ~25% of yield variance and calling for future work incorporating policy and technology factors.
 
+---
 
 ### **Index Condition Pushdown Optimization (August 2024 – Nov 2024)** 
 
@@ -28,6 +31,8 @@ format: html
   - Implemented Index Condition Pushdown (ICP) to enhance database query performance and reduce unnecessary data retrievals.
   - Optimized query execution speed by up to 40% by filtering data at the storage engine level.
   - Improved system efficiency and scalability for large-scale analytical workloads.
+
+---
 
 ### **Explanatory Analysis of Gender Disparities in Digital Financial Access – Uganda (August 2024 – Nov 2024)**
 <!--![](files\ISSS602.png){.lightbox .isss602 width="450"}-->
@@ -44,6 +49,8 @@ format: html
   - Revealed behavioral segmentation within the female population — monogamously married women showed the highest adoption rates, while single, cohabiting, and divorced women lagged, pointing to socioeconomic rather than purely gender-based drivers.
   - Translated findings into two policy recommendations — expanding rural access points to reduce registration friction, and leveraging community ambassadors/social proof to close the awareness gap for women — while flagging data limitations around cultural and household-level financial dynamics.
 
+---
+
 ### **Digital Technology for Sustainability – Reducing Food Waste in Singapore (Nov 2024 – Dec 2024)** 
 <!--![](files\Figma Design.png){.lightbox .figma-float width="500"}-->
 
@@ -52,6 +59,8 @@ format: html
   - Engineered real-time data analytics and carbon accounting models to track household consumption patterns, quantify CO₂ emission impacts, and identify systemic inefficiencies.
   - Optimized technology usage to drive long-term sustainability, combining automated recipe recommendations, expiry reminders, and financial loss metrics to minimize food spoilage.
   - Conducted multi-stakeholder analyses to propose technology-driven policy interventions and future IoT/barcode automation capabilities aimed at scaling household-level food waste reduction. 
+
+---
 
 ### **Multimodal Emotional Sentiment Analysis (Jan 2025 – April 2025)** 
 
@@ -62,6 +71,8 @@ format: html
   - Developed a BiLSTM architecture with GELU-activated MLP layers and dropout regularization for utterance-level classification.
   - Built a hierarchical ensemble with weighted soft voting and a rare-class detector, improving fear recall from 0% to 14% and disgust recall from 0% to 9%.
   - Achieved 65% weighted-average accuracy, outperforming the reported DialogueRNN benchmark (64% vs. 60.25%).
+
+---
 
 ### **Enhancing Hotel Revenue through Data-Driven Insights (Jan 2025 – April 2025)** 
 
@@ -75,12 +86,16 @@ format: html
   - Customer segmentation: K-means clustering (stay duration + spend) → 3 guest segments (budget, high-value, mid-spend) by channel/payment.
   - Retention testing: Simulated A/B test (control vs. discounted group, iterative 5–20% rates) with t-test on 90-day repeat bookings to measure discount impact on loyalty.
 
+---
+
 ### **Stock Portfolio Analysis & Risk Management (April 2025 – June 2025)**
 
   - Course: Spreadsheet modeling for Descision Making
   - Built an Excel-based financial simulation tool using What-If Analysis and Solver to optimize investment portfolios.
   - Analyzed risk–return trade-offs to support informed decision-making.
   - Improved understanding of portfolio diversification and financial performance forecasting.
+
+---
 
 ### **Optimizing retail replenishment – production ready ML pipeline for stock replenishment(September 2025 – November 2025)**
 
@@ -91,7 +106,12 @@ format: html
   - Designed inventory replenishment logic combining predicted demand, lead time, safety stock, and business constraints (storage capacity, shelf life).
   - Implemented model and business monitoring (RMSE, MAPE, stock-out and overstock rates, drift detection) to support continuous improvement and data-driven decisions.
 
+
+---
+
 # **Undergraduate Projects**
+
+---
 
 ### **COVID-19 Dashboard (August 2020 – May 2021)**
 
@@ -99,16 +119,22 @@ format: html
   - Utilized Python (Pandas, NumPy, Matplotlib) and Folium in Jupyter Notebook to generate dynamic maps and analytical insights. \
   - Improved data accessibility for researchers by providing real-time, map-based pandemic tracking.\
 
+---
+
 ### **OurApp – Node.js-based Content Sharing Website (August 2021 – May 2022)** 
 
   - Developed a full-stack web application enabling users to post and share creative content such as poems and short writings. \
   - Built using HTML, CSS, JavaScript, and Node.js for seamless front-end and back-end integration. \
   - Published a related paper in the International Journal of Innovation Science and Research Technology, showcasing project innovation.\
 
+---
+
 ### **Blood Bank Management System : Personal project** 
 
   - Engineered a desktop software system to automate blood inventory, donor records, and transaction management for blood banks. \
   - Tools & Technologies: Java, NetBeans IDE. \
   - Enhanced operational efficiency by digitizing manual record-keeping processes.\
+
+---
 
 ::: 

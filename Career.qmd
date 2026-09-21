@@ -3,6 +3,7 @@ title: "Career Journey"
 format: html
 ---
 
+
 ### **Tribore Technologies PVT LTD**                   
 - **Data Consultant (April 2026 - Present)** 
 
@@ -62,3 +63,4 @@ format: html
 - **Analyst (March 2022 - December 2023)**
 
     Conducted SEO and market analysis to identify growth opportunities, boosting client acquisition and online visibility. Developed and optimized SEO campaigns achieving 40%+ engagement growth, while leveraging performance analytics to improve campaign effectiveness and reach.
+
