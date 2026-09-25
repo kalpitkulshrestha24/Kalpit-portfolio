@@ -31,7 +31,7 @@ Major in Cloud Computing & Virtualization
 
 ---
 
-## 🛠 Skills
+## 🛠 Skills {#sec-skills}
 
 - **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn, Transformer), R, HTML. \ 
 - **Cloud & Data Platforms:** Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2), SAS Viya \ 
