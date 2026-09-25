@@ -30,3 +30,20 @@ I am passionate about *turning complex data into insights* that drive *business 
   <a href="projects.qmd" class="btn btn-secondary">View Projects →</a>
 </div>
 
+\
+\
+\
+\
+
+### CORE COMPETENCIES
+Data Science and Predictive Modeling  **|**  Business Intelligence (BI) and MI Reporting  **|**  Machine Learning (Supervised and Unsupervised /CNN)  **|**  Generative AI and LLM Integration 
+SQL and Data Pipeline Engineering  **|**  Statistical Analysis and Regression Modeling  **|**  Operations Analytics and Process Optimization   **|**  Cross-Functional Stakeholder Management 
+Financial Data Reconciliation and Fintech Analytics  **|**  Maritime and Network Analytics  **|**  Dashboard Development (Metabase, Looker Studio)  **|**  Cloud Platforms (GCP, AWS) 
+Digital Marketing and SEO Analytics  **|**  Document Automation (Vision-Language AI)  **|**  Data-Driven Strategic Decision-Making 
+
+
+
+
+
+
+[link text](files\Kalpit_Kulshrestha_Resume.pdf){target="_blank"}-->
