@@ -40,4 +40,3 @@ Data Science and Predictive Modeling  **|**  Business Intelligence (BI) and MI R
 SQL and Data Pipeline Engineering  **|**  Statistical Analysis and Regression Modeling  **|**  Operations Analytics and Process Optimization   **|**  Cross-Functional Stakeholder Management 
 Financial Data Reconciliation and Fintech Analytics  **|**  Maritime and Network Analytics  **|**  Dashboard Development (Metabase, Looker Studio)  **|**  Cloud Platforms (GCP, AWS) 
 Digital Marketing and SEO Analytics  **|**  Document Automation (Vision-Language AI)  **|**  Data-Driven Strategic Decision-Making 
-
