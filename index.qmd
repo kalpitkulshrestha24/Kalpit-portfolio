@@ -41,9 +41,3 @@ SQL and Data Pipeline Engineering  **|**  Statistical Analysis and Regression Mo
 Financial Data Reconciliation and Fintech Analytics  **|**  Maritime and Network Analytics  **|**  Dashboard Development (Metabase, Looker Studio)  **|**  Cloud Platforms (GCP, AWS) 
 Digital Marketing and SEO Analytics  **|**  Document Automation (Vision-Language AI)  **|**  Data-Driven Strategic Decision-Making 
 
-
-
-
-
-
-[link text](files\Kalpit_Kulshrestha_Resume.pdf){target="_blank"}-->
