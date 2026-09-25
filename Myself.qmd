@@ -18,13 +18,14 @@ When I'm not working, I'm usually reading — currently AI 2041 by Kai-Fu Lee, w
 ---
 
 ## 🎓 Education
-###  **Singapore Management University (SMU)**  (August 2024 – January 2026) 
-**Master of IT in Business (MITB)**, Major in Data Science & Analytics \
+#### **Master of IT in Business (MITB) - Data Science & Analytics** (August 2024 – January 2026) 
+*Singapore Management University (SMU), Singapore* \
 *Coursework*  : Machine Learning Engineering, Applied Machine Learning, Data Science for business, Geospatial Analysis & Application, Customer Analysis & application.
 \
 
-### **Galgotias University, India** (August 2018 - May 2022)
-**Bachelor of Technology in Computer Science and Engineering in Cloud Computing & Virtualization ** 
+#### **Bachelor of Technology, Computer Science and Engineering** (August 2018 - May 2022)
+*Galgotias University, India* \
+Major in Cloud Computing & Virtualization
 \ 
 \
 

@@ -62,5 +62,8 @@ format: html
 ### **REW Constructions PVT LTD**
 - **Analyst (March 2022 - December 2023)**
 
-    Conducted SEO and market analysis to identify growth opportunities, boosting client acquisition and online visibility. Developed and optimized SEO campaigns achieving 40%+ engagement growth, while leveraging performance analytics to improve campaign effectiveness and reach.
+    - Conducted SEO and market analysis to identify growth opportunities, driving improved client acquisition and online visibility in the construction sector.
 
+    - Developed and optimized SEO-driven content and digital campaigns, resulting in a 40%+ increase in online engagement across web and social media platforms.
+
+    - Created and analysed performance metrics for digital content, delivering data-backed insights that enhanced campaign effectiveness and audience reach.
