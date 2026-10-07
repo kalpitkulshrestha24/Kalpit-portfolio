@@ -157,10 +157,38 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="tabset-margin-container"></div><div class="panel-tabset project-cont">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><strong>Postgraduate Projects</strong></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><strong>Undergraduate Projects</strong></a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><strong>Career</strong></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><strong>Postgraduate Projects</strong></a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href=""><strong>Undergraduate Projects</strong></a></li></ul>
 <div class="tab-content project-cont">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<section id="ai-powered-kyc-document-extraction-using-vison-language-models" class="level3">
+<h3 class="anchored" data-anchor-id="ai-powered-kyc-document-extraction-using-vison-language-models"><strong>AI-Powered KYC Document Extraction using Vison-Language Models</strong></h3>
+<p><em>Tribore Technologies</em></p>
+<ul>
+<li>Built an automated KYC pipeline that classifies each document as Aadhaar, PAN, Driving License or Unknown. It then extracts key fields (name, ID number, DOB, address, issue and expiry dates, father’s name, gender) from both image and PDF inputs. &nbsp;</li>
+<li>Evaluated multiple vision-language models, including Qwen3-VL (via Hugging Face Transformers), InternVL and Ollama-served models. I compared them on extraction accuracy, speed and memory footprint to choose the best fit for real-world ID documents.<br>
+</li>
+<li>Ran GPU inference on Kaggle by loading the model in 4-bit NF4 quantization (bitsandbytes) so it fits on a T4 GPU. I wrote a structured prompt that forces strict JSON output, and built a robust parser that recovers the JSON even when the model adds extra text, falling back to “Unknown” on bad output.<br>
+</li>
+<li>Deployed on Google Cloud Platform (GCP), using Cloud Storage to hold the input images and PDFs (converted to images where needed) and to store the extracted output. A batch process runs a whole folder of documents, handles per-file errors without stopping, and writes the results to a single CSV or Google Sheet.<br>
+</li>
+<li>Outcome: KYC data entry goes from manual typing to a few minutes of automated batch processing. It produces structured, machine-readable records plus automatic document-type validation, which reduces human error and speeds up customer onboarding. Banks, fintechs, NBFCs and any business that onboards customers can reuse it as a low-cost, scalable alternative to manual verification or template-based OCR. It adapts to new document types by changing the prompt rather than retraining a model.<br>
+</li>
+</ul>
 <hr>
+</section>
+<section id="bi-mi-analytics-platform-for-fleet-operations" class="level3">
+<h3 class="anchored" data-anchor-id="bi-mi-analytics-platform-for-fleet-operations"><strong>BI &amp; MI Analytics Platform for Fleet Operations</strong></h3>
+<p><em>Tribore Technologies</em></p>
+<ul>
+<li>Built and maintained BI/MI dashboards in Metabase and Google Looker Studio, writing SQL queries to clean and structure data from multiple sources. This gave the operations and business teams self-serve visibility into key metrics such as collections, driver activity, vehicle utilization and daily performance. &nbsp;</li>
+<li>Led BI analysis on driver-vehicle pairings, combining driver behaviour data (e.g., trip patterns, earnings, payment consistency) with vehicle performance analytics (e.g., utilization, uptime, maintenance). This guided fleet allocation decisions and helped maximize profitability per vehicle. &nbsp;</li>
+<li>Automated financial reconciliation of Easebuzz and Driver’s Klub data with a daily Python tracking script that validates collections against Easebuzz transaction IDs. It flags mismatches early and keeps payment records accurate, replacing a manual, error-prone check. &nbsp;</li>
+<li>Owned data operations and reporting across a driver-centric fintech mobility platform, working cross-functionally with operations, finance and business teams to deliver reliable financial and operational reports, and to turn their requests into dashboards and metrics. &nbsp;</li>
+<li>Outcome: faster, data-driven decisions and fewer manual reporting tasks. Operations teams could track performance in real time without waiting for ad-hoc reports. Finance gained trustworthy, reconciled collection data, and leadership gained clear insight into which driver-vehicle combinations drive the most profit. This improved accuracy, saved team hours, and made fleet and cash-flow decisions more confident.</li>
+</ul>
+</section>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <section id="climate-change-impact-on-agriculture-august-2024-nov-2024" class="level3">
 <h3 class="anchored" data-anchor-id="climate-change-impact-on-agriculture-august-2024-nov-2024"><strong>Climate Change Impact on Agriculture (August 2024 – Nov 2024)</strong></h3>
 <ul>
@@ -269,8 +297,7 @@ ul.task-list li input[type="checkbox"] {
 <hr>
 </section>
 </div>
-<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
-<hr>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <section id="covid-19-dashboard-august-2020-may-2021" class="level3">
 <h3 class="anchored" data-anchor-id="covid-19-dashboard-august-2020-may-2021"><strong>COVID-19 Dashboard (August 2020 – May 2021)</strong></h3>
 <ul>

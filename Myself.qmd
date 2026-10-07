@@ -17,20 +17,6 @@ When I'm not working, I'm usually reading — currently AI 2041 by Kai-Fu Lee, w
 
 ---
 
-## 🎓 Education
-#### **Master of IT in Business (MITB) - Data Science & Analytics** (August 2024 – January 2026) 
-*Singapore Management University (SMU), Singapore* \
-*Coursework*  : Machine Learning Engineering, Applied Machine Learning, Data Science for business, Geospatial Analysis & Application, Customer Analysis & application.
-\
-
-#### **Bachelor of Technology, Computer Science and Engineering** (August 2018 - May 2022)
-*Galgotias University, India* \
-Major in Cloud Computing & Virtualization
-\ 
-\
-
----
-
 ## 🛠 Skills {#sec-skills}
 
 - **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn, Transformer), R, HTML. \ 
@@ -46,10 +32,29 @@ Major in Cloud Computing & Virtualization
 
 ---
 
+## 🎓 Education
+
+#### **Master of IT in Business (MITB) - Data Science & Analytics** (August 2024 – January 2026) 
+*Singapore Management University (SMU), Singapore* \
+*Coursework*  : Machine Learning Engineering, Applied Machine Learning, Data Science for business,
+Geospatial Analysis & Application, Customer Analysis & application.
+\
+
+#### **Bachelor of Technology, Computer Science and Engineering** (August 2018 - May 2022)
+*Galgotias University, India* \
+Major in Cloud Computing & Virtualization
+\ 
+
+#### **Junior College (Senior Secondary college)**
+*Shriji Baba Saraswati Vidya Mandir, Mathura (UP), India* \
+Major in Science (Physics, Chemistry, Mathematics)
+\
+
 
 ## 📫 Contact Me
+
+- Work Email: [kalpit.k.work@gmail.com](mailto: kalpit.k.work@gmail.com) \ 
+
 <!--
-- Download my [Resume](files/Kalpit_Resume_2026A.pdf){target="_blank"}
--->
-- Personal Email: [kalpitkulshrestha15@gmail.com](mailto: kalpitkulshrestha15@gmail.com) \ 
 - SMU Email: [kalpit.k.2024@mitb.smu.edu.sg](mailto: kalpit.k.2024@mitb.smu.edu.sg)
+-->

@@ -23,6 +23,8 @@ format: html
     
     - Tools & Technology: Google Cloud platform (Big Query), Google data studio (Looker), Metabase, Python (Transformer library, Pillow library, Google GenAI, SQL- Metabase) 
 
+---
+
 ### **Singapore Management University**
 - **SMU - Lee Kong Chian School of Business (June 2025 - November 2025)**
 
@@ -55,9 +57,7 @@ format: html
 
 8. Supported the Liability of Foreignness project, examining foreign maritime firms operating in the United States, by cleaning and preparing datasets during its preliminary stage in collaboration with Copenhagen Business School, Denmark.
 
-
-
-
+---
 
 ### **REW Constructions PVT LTD**
 - **Analyst (March 2022 - December 2023)**

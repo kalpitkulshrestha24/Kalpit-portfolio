@@ -5,9 +5,32 @@ format: html
 
 ::: {.panel-tabset .project-cont}
 
-# **Postgraduate Projects**
+# **Career**
+
+### **AI-Powered KYC Document Extraction using Vison-Language Models**
+*Tribore Technologies*
+
+  - Built an automated KYC pipeline that classifies each document as Aadhaar, PAN, Driving License or Unknown. It then extracts key fields (name, ID number, DOB, address, issue and expiry dates, father's name, gender) from both image and PDF inputs. \ 
+  - Evaluated multiple vision-language models, including Qwen3-VL (via Hugging Face Transformers), InternVL and Ollama-served models. I compared them on extraction accuracy, speed and memory footprint to choose the best fit for real-world ID documents. \
+  - Ran GPU inference on Kaggle by loading the model in 4-bit NF4 quantization (bitsandbytes) so it fits on a T4 GPU. I wrote a structured prompt that forces strict JSON output, and built a robust parser that recovers the JSON even when the model adds extra text, falling back to "Unknown" on bad output. \
+  - Deployed on Google Cloud Platform (GCP), using Cloud Storage to hold the input images and PDFs (converted to images where needed) and to store the extracted output. A batch process runs a whole folder of documents, handles per-file errors without stopping, and writes the results to a single CSV or Google Sheet. \
+  - Outcome: KYC data entry goes from manual typing to a few minutes of automated batch processing. It produces structured, machine-readable records plus automatic document-type validation, which reduces human error and speeds up customer onboarding. 
+    Banks, fintechs, NBFCs and any business that onboards customers can reuse it as a low-cost, scalable alternative to manual verification or template-based OCR. It adapts to new document types by changing the prompt rather than retraining a model. \
+
 
 ---
+
+### **BI & MI Analytics Platform for Fleet Operations**
+*Tribore Technologies*
+
+  - Built and maintained BI/MI dashboards in Metabase and Google Looker Studio, writing SQL queries to clean and structure data from multiple sources. This gave the operations and business teams self-serve visibility into key metrics such as collections, driver activity, vehicle utilization and daily performance. \ 
+  - Led BI analysis on driver-vehicle pairings, combining driver behaviour data (e.g., trip patterns, earnings, payment consistency) with vehicle performance analytics (e.g., utilization, uptime, maintenance). This guided fleet allocation decisions and helped maximize profitability per vehicle. \ 
+  - Automated financial reconciliation of Easebuzz and Driver's Klub data with a daily Python tracking script that validates collections against Easebuzz transaction IDs. It flags mismatches early and keeps payment records accurate, replacing a manual, error-prone check. \ 
+  - Owned data operations and reporting across a driver-centric fintech mobility platform, working cross-functionally with operations, finance and business teams to deliver reliable financial and operational reports, and to turn their requests into dashboards and metrics. \ 
+  - Outcome: faster, data-driven decisions and fewer manual reporting tasks. Operations teams could track performance in real time without waiting for ad-hoc reports. Finance gained trustworthy, reconciled collection data, and leadership gained clear insight into which driver-vehicle combinations drive the most profit. This improved accuracy, saved team hours, and made fleet and cash-flow decisions more confident.
+  
+
+# **Postgraduate Projects**
 
 ### **Climate Change Impact on Agriculture (August 2024 – Nov 2024)** 
 
@@ -110,8 +133,6 @@ format: html
 ---
 
 # **Undergraduate Projects**
-
----
 
 ### **COVID-19 Dashboard (August 2020 – May 2021)**
 
