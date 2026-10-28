@@ -45,8 +45,8 @@
     "objectID": "Myself.html#contact-me",
     "href": "Myself.html#contact-me",
     "title": "About Me",
-    "section": "📫 Contact Me",
-    "text": "📫 Contact Me\n\nWork Email: kalpit.k.work@gmail.com"
+    "section": "#### 📫 Contact Me",
+    "text": "#### 📫 Contact Me\n\nWork Email: kalpit.k.work@gmail.com  \nSMU Email: kalpit.k.2024@mitb.smu.edu.sg"
   },
   {
     "objectID": "Myself.html#skills-skill-section",
@@ -60,7 +60,7 @@
     "href": "Myself.html#sec-skills",
     "title": "About Me",
     "section": "🛠 Skills",
-    "text": "🛠 Skills\n\nLanguages & Frameworks: Python (Pandas, NumPy, Matplotlib, Seaborn, Transformer), R, HTML.  \nCloud & Data Platforms: Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2), SAS Viya  \nDatabases: MySQL  \nData Science & Machine Learning: Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling  \nGenerative AI & LLMs: Open-Source Models (Ollama, Hugging Face, Qwen2.5-VL/Qwen3-VL, InternVL), Google API Integration  \nData Visualization & Analytics: SAS Viya, Looker Studio (Google Data Studio), Metabase  \nDeveloper Tools & DevOps: Git, GitHub, Docker, VS Code, NetBeans  \nCollaboration & Design: Jira, Confluence, Slack, Figma (UI/UX)  \nCertifications: AWS: cloud foundation, understanding prompt engineering, Introduction to Snowflake SQL,  \nVolunteer work: Senior volunteer in NASA SPACE APP CHALLENGE, Member of Management club and online promotion team at Galgotias, Senior Under Officer in National Cadet Corps (India) at school."
+    "text": "🛠 Skills\n\nLanguages & Frameworks: Python (Pandas, NumPy, Matplotlib, Seaborn, Pytorch, SciKit-Learn), ML-Transformer, R, HTML  \nCloud & Data Platforms: Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2), SAS Viya  \nDatabases: MySQL  \nData Science & Machine Learning: Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling  \nGenerative AI & LLMs: Open-Source Models (Ollama, Hugging Face, Qwen2.5-VL/Qwen3-VL, InternVL), Google API Integration  \nData Visualization & Analytics: SAS Viya, Looker Studio (Google Data Studio), Metabase  \nDeveloper Tools & DevOps: Git, GitHub, Docker, VS Code, NetBeans  \nCollaboration & Design: Jira, Confluence, Slack, Figma (UI/UX)"
   },
   {
     "objectID": "index.html#section",
@@ -75,5 +75,19 @@
     "title": "Home",
     "section": "Core Competencies",
     "text": "Core Competencies\n\n\nData Science & Machine Learning\n\nData Science & Predictive Modeling Machine Learning (Supervised, Unsupervised, CNN) Statistical Analysis & Regression Modeling Generative AI & LLM Integration Document Automation (Vision-Language AI)\n\n\n\nAnalytics & Business Intelligence\n\nBusiness Intelligence (BI) & MI Reporting Dashboard Development (Metabase, Looker Studio) Operations Analytics & Process Optimization Digital Marketing & SEO Analytics Data-Driven Strategic Decision-Making\n\n\n\nData Engineering & Cloud\n\nSQL & Data Pipeline Engineering Cloud Platforms (GCP, AWS)\n\n\n\nDomain Expertise\n\nFinancial Data Reconciliation & Fintech Analytics Maritime & Network Analytics Cross-Functional Stakeholder Management"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Kalpit Kulshrestha",
+    "section": "",
+    "text": "Work Email: kalpit.k.work@gmail.com  \nSMU Email: kalpit.k.2024@mitb.smu.edu.sg"
+  },
+  {
+    "objectID": "Myself.html#contact-me-1",
+    "href": "Myself.html#contact-me-1",
+    "title": "About Me",
+    "section": "📫 Contact Me",
+    "text": "📫 Contact Me\n\nWork Email: kalpit.k.work@gmail.com  \nSMU Email: kalpit.k.2024@mitb.smu.edu.sg"
   }
 ]

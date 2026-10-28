@@ -35,7 +35,6 @@ I am passionate about *turning complex data into insights* that drive *business 
 
 \ 
 
-
 <!-- Add this block wherever you want the Core Competencies section on your page -->
 
 <div class="competencies">
@@ -84,5 +83,4 @@ I am passionate about *turning complex data into insights* that drive *business 
 </div>
 
 </div>
-
 

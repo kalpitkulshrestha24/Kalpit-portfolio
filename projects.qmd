@@ -5,6 +5,7 @@ format: html
 
 ::: {.panel-tabset .project-cont}
 
+
 # **Career**
 
 ### **AI-Powered KYC Document Extraction using Vison-Language Models**

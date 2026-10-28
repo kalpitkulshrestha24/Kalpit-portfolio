@@ -2,6 +2,7 @@
 title: "About Me"
 format: html
 ---
+<img src="files/SMU Graduation.jpeg" class="smu_grad">
 
 Hi, I'm Kalpit Kulshrestha. I am a Data Scientist and Machine Learning Specialist focused on building intelligent systems that turn raw, complex data into practical business solutions. With a degree in *Computer Science Engineering* and a *Master’s in IT in Business* from *Singapore Management University*, my work spans deep learning, multimodal vision-language models, and scalable data engineering.
 
@@ -11,15 +12,16 @@ Outside of my career and academic journey, I'm someone who's always pushing to g
 
 When I'm not working, I'm usually reading — currently AI 2041 by Kai-Fu Lee, with Atomic Habits as a personal favorite. I unwind with music and enjoy documentaries that make me see the world a little differently. Feel free to explore my portfolio to see my latest projects, or reach out to connect.
 
-<div class="cta-buttons">
-  <a href="files\Kalpit_Kulshrestha_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">📄 View Resume</a>
-</div>
+#### 📫 Contact Me \ 
 
----
+  - Work Email: [kalpit.k.work@gmail.com](mailto: kalpit.k.work@gmail.com) \ 
+
+  - SMU Email: [kalpit.k.2024@mitb.smu.edu.sg](mailto: kalpit.k.2024@mitb.smu.edu.sg)
+
 
 ## 🛠 Skills {#sec-skills}
 
-- **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn, Transformer), R, HTML. \ 
+- **Languages & Frameworks:** Python (Pandas, NumPy, Matplotlib, Seaborn, Pytorch, SciKit-Learn), ML-Transformer, R, HTML \ 
 - **Cloud & Data Platforms:** Google Cloud Platform (BigQuery), Snowflake, Amazon Web Services (EC2), SAS Viya \ 
 - **Databases:** MySQL \ 
 - **Data Science & Machine Learning:** Scikit-learn, CNN (Convolutional Neural Networks), Supervised/Unsupervised Learning, Data Extraction, Data Wrangling \ 
@@ -27,8 +29,10 @@ When I'm not working, I'm usually reading — currently AI 2041 by Kai-Fu Lee, w
 - **Data Visualization & Analytics:** SAS Viya, Looker Studio (Google Data Studio), Metabase \ 
 - **Developer Tools & DevOps:** Git, GitHub, Docker, VS Code, NetBeans \ 
 - **Collaboration & Design:** Jira, Confluence, Slack, Figma (UI/UX) \ 
-- **Certifications:** AWS: cloud foundation, understanding prompt engineering, Introduction to Snowflake SQL, \ 
+
+<!-- **Certifications:** AWS: cloud foundation, understanding prompt engineering, Introduction to Snowflake SQL, \ 
 - **Volunteer work:** Senior volunteer in NASA SPACE APP CHALLENGE, Member of Management club and online promotion team at Galgotias, Senior Under Officer in National Cadet Corps (India) at school. \ 
+--->
 
 ---
 
@@ -49,12 +53,3 @@ Major in Cloud Computing & Virtualization
 *Shriji Baba Saraswati Vidya Mandir, Mathura (UP), India* \
 Major in Science (Physics, Chemistry, Mathematics)
 \
-
-
-## 📫 Contact Me
-
-- Work Email: [kalpit.k.work@gmail.com](mailto: kalpit.k.work@gmail.com) \ 
-
-<!--
-- SMU Email: [kalpit.k.2024@mitb.smu.edu.sg](mailto: kalpit.k.2024@mitb.smu.edu.sg)
--->
